@@ -1,141 +1,37 @@
 # B2B GTM Funnel & Unit Economics Analysis
 
-## Business Question
-
-Professional services SaaS companies (accounting, legal, consulting) frequently over-invest in high-volume, low-efficiency channels while under-funding the channels that actually generate sustainable revenue. This analysis addresses a specific version of that problem: given a fixed $20,800/month acquisition budget across five channels, where should the next dollar go — and how much incremental ARR does each reallocation scenario produce?
+**[→ View Live Dashboard](https://b2b-gtm-analytics.streamlit.app)**
 
 ---
 
-## Key Findings
+A end-to-end growth analytics project built to answer a question most B2B SaaS companies get wrong: *which acquisition channels are actually worth the money?*
 
-1. **Referral has 43× LTV:CAC — 17× better than the next channel, yet receives only 4% of budget.** At $800/month in program management costs, Referral acquires customers for $830 each with a sub-1-month payback period. Every dollar shifted here generates more pipeline than any other motion.
-
-2. **Paid Search has negative unit economics.** LTV:CAC = 0.95×. The $8,500/month program costs more to run than the lifetime value of customers it generates. Its 16.3-month payback period means capital stays locked up for over a year before breaking even — the worst in the portfolio.
-
-3. **Inbound Organic is the hidden efficiency winner.** At 4.4× LTV:CAC and 2.9-month payback, it is structurally underfunded at $3,000/month. Its 12.6% lead-to-close rate is second only to Referral.
-
-4. **A budget-neutral reallocation (Scenario C) projects +$759K additional ARR** by cutting Paid Search 40%, tripling Referral, and growing Organic 50% — at the same $20,800/month total spend.
-
-5. **Rep performance varies 3× from top to bottom.** Rep A generates $3× Rep E's revenue on comparable deal volume, driven by a ~2× win rate gap and 22% higher ACV. The gap is addressable through discovery coaching, not additional headcount.
+The analysis covers 1,000 leads across a 24-month pipeline for a professional services SaaS company (accounting, legal, consulting). It looks at where deals drop off, what each customer actually costs to acquire, and what happens to revenue if you move budget from the worst-performing channel to the best.
 
 ---
 
-## Recommendations
+## What I found
 
-| # | Action | Projected Impact | Timeline |
-|---|--------|------------------|----------|
-| **1** | Shift 30% of Paid Search budget ($2,550/mo) to Referral incentives and a CS-led referral motion | +$110–340K ARR; blended CAC drops ~30% | 30–60 days to implement |
-| **2** | Double Inbound Organic to $6K/mo via CFO-targeted content series and technical SEO | +$117K ARR at maintained efficiency | 60–90 days to ramp |
-| **3** | 90-day Rep E enablement sprint: shadowing, ICP qualification rubric, weekly deal reviews | +$60–90K ARR at zero incremental spend | Immediate |
-
-Combined execution at flat total spend projects **+$267–550K ARR** — a 34–70% lift over the $791K current annual baseline.
+- **Referral has a 45× LTV:CAC ratio** — and only gets 4% of the budget
+- **Paid Search is destroying value** — LTV:CAC of 1.6× means every customer costs more to acquire than they're worth over their lifetime
+- **Inbound Organic is the quiet winner** — second-best unit economics, consistently underfunded
+- **One rep generates 3× the revenue of another** on the same deal volume — a coaching problem, not a hiring one
+- **A budget-neutral reallocation** (same total spend, just shifted) projects +$759K ARR
 
 ---
 
-## Methodology
+## What's in the dashboard
 
-**Dataset:** 1,000 synthetic B2B SaaS pipeline records generated with `numpy` random seed 42. Leads span January 2023 – December 2024. Channel mix, conversion rates, ACV distributions, sales cycles, and churn rates are calibrated to reflect realistic professional-services SaaS benchmarks (Outbound ~3.5% close rate, Referral ~26%, Organic ~12.6%).
+Five pages, all interactive:
 
-**Unit Economics:**
-- **CAC** = total channel spend (24 months) ÷ customers acquired
-- **LTV** = avg ACV × (avg contract months ÷ 12) × (1 − churn rate), segmented by company size
-- **Payback** = CAC ÷ (ACV ÷ 12)
-- **Sales Velocity** = (# deals × ACV × win rate) ÷ avg sales cycle days
-
-**Budget scenarios** are modelled by holding efficiency (ARR per $ spent) constant at observed channel rates, then projecting the ARR impact of redistributing spend.
-
-**Tools:** Python 3, pandas, NumPy, Plotly, Streamlit, SQLite, Jupyter.
+- **Executive Summary** — funnel waterfall, channel mix vs. revenue, pipeline trend
+- **Funnel Analysis** — stage-by-stage drop-off by channel, conversion heatmap
+- **Unit Economics** — CAC, LTV:CAC, payback period, LTV by segment
+- **Budget Scenarios** — model any spend allocation and see projected ARR impact in real time
+- **Rep & Pipeline Health** — quota attainment, win rates, deal age, pipeline coverage
 
 ---
 
-## Project Structure
+## Stack
 
-```
-gtm_analysis/
-├── data/
-│   ├── pipeline_data.csv       # 1,000-row pipeline dataset
-│   ├── monthly_spend.csv       # Channel spend Jan 2023–Dec 2024
-│   └── pipeline.db             # SQLite database (generated by ETL)
-├── sql/
-│   └── funnel_analysis.sql     # 10 annotated SQL queries
-├── notebooks/
-│   └── gtm_analysis.ipynb      # Full analyst-style Jupyter notebook
-├── src/
-│   ├── generate_data.py        # Dataset generation (seed 42)
-│   ├── pipeline_etl.py         # CSV → SQLite ETL + SQL verification
-│   └── metrics.py              # CAC, LTV, payback, velocity functions
-├── app.py                      # 5-page Streamlit dashboard
-├── requirements.txt
-└── README.md
-```
-
----
-
-## How to Run
-
-### 1. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 2. Generate data (already included — skip if CSVs exist)
-
-```bash
-python3 src/generate_data.py
-```
-
-### 3. Run the ETL pipeline
-
-```bash
-python3 src/pipeline_etl.py
-```
-
-Loads CSVs into `data/pipeline.db`, runs all 10 SQL queries, and prints a validation report.
-
-### 4. Launch the Streamlit dashboard
-
-```bash
-streamlit run app.py
-```
-
-Opens at `http://localhost:8501` with five pages: Executive Summary, Funnel Analysis, Unit Economics, Budget Scenario Modeling, and Rep & Pipeline Health.
-
-### 5. Run the Jupyter notebook
-
-```bash
-jupyter notebook notebooks/gtm_analysis.ipynb
-```
-
-Or open directly in VS Code / JupyterLab.
-
----
-
-## Dashboard Pages
-
-| Page | What It Shows |
-|------|---------------|
-| **Executive Summary** | 4 KPI cards, full funnel waterfall, channel mix vs. revenue, MoM pipeline trend |
-| **Funnel Analysis** | Stage conversion by channel, drop-off heatmap, funnel volume |
-| **Unit Economics** | CAC, LTV:CAC (colour-coded), payback, LTV by segment |
-| **Budget Scenarios** | Current allocation, 3 pre-built scenarios, interactive spend sliders |
-| **Rep & Pipeline Health** | Quota attainment, win rate scatter, pipeline coverage gauge, deal age heatmap |
-
----
-
-## SQL Queries (`sql/funnel_analysis.sql`)
-
-10 fully commented queries covering:
-
-1. Full funnel conversion waterfall by channel
-2. CAC by channel + MoM trend
-3. LTV by customer segment
-4. LTV:CAC ratio with efficiency ratings
-5. Payback period by channel
-6. Sales velocity by channel
-7. Rep performance analysis
-8. Pipeline coverage ratio vs. quarterly target
-9. Q1 2023 cohort retention analysis
-10. MoM pipeline trend with 3-month rolling average
-
-All queries run against `data/pipeline.db` (SQLite). Compatible with any SQL client that supports CTEs and window functions.
+Python · SQL · Pandas · Plotly · Streamlit · SQLite
