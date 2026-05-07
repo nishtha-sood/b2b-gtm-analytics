@@ -1,0 +1,1001 @@
+lead_id,lead_source,lead_date,mql_date,sql_date,opportunity_date,close_date,deal_status,deal_value,contract_length_months,industry,company_size,region,sales_rep,days_to_close,churn_flag
+L0001,Outbound Email,2024-06-12,,,,,Open,0.0,12,Management Consulting,Mid-Market,West,Rep B,,0
+L0002,LinkedIn Ads,2023-11-01,,,,,Open,0.0,24,Management Consulting,SMB,Southeast,Rep B,,0
+L0003,Outbound Email,2024-08-08,2024-08-29,,,,Open,0.0,12,Accounting,Enterprise,West,Rep C,,0
+L0004,Outbound Email,2024-04-23,2024-05-11,2024-05-25,,,Open,0.0,24,Management Consulting,Mid-Market,Northeast,Rep D,,0
+L0005,Paid Search,2023-03-25,2023-04-01,,,,Open,0.0,36,Accounting,SMB,Midwest,Rep B,,0
+L0006,Outbound Email,2024-10-18,2024-10-26,,,,Open,0.0,12,Management Consulting,Enterprise,Northeast,Rep D,,0
+L0007,Inbound Organic,2024-06-04,2024-06-14,,,,Open,0.0,12,Management Consulting,SMB,Midwest,Rep D,,0
+L0008,Outbound Email,2024-06-20,,,,,Open,0.0,12,Accounting,SMB,Northeast,Rep A,,0
+L0009,Paid Search,2023-04-18,,,,,Open,0.0,24,Accounting,SMB,Northeast,Rep E,,0
+L0010,LinkedIn Ads,2023-11-07,2023-11-19,2023-12-10,,,Open,0.0,24,Management Consulting,Mid-Market,Midwest,Rep A,,0
+L0011,Paid Search,2023-09-25,2023-10-03,2023-10-20,2023-11-05,2023-12-03,Closed Lost,0.0,12,Accounting,SMB,Northeast,Rep D,,0
+L0012,LinkedIn Ads,2024-09-21,2024-10-07,,,,Open,0.0,24,Financial Advisory,SMB,Northeast,Rep C,,0
+L0013,LinkedIn Ads,2024-03-16,,,,,Open,0.0,12,Management Consulting,SMB,International,Rep D,,0
+L0014,Inbound Organic,2024-07-14,,,,,Open,0.0,12,Management Consulting,SMB,Northeast,Rep D,,0
+L0015,Outbound Email,2023-11-03,2023-11-20,2023-12-12,2023-12-31,2024-02-18,Closed Lost,0.0,12,Accounting,SMB,Midwest,Rep D,,0
+L0016,Outbound Email,2023-06-22,2023-07-12,,,,Open,0.0,36,Management Consulting,Mid-Market,Midwest,Rep D,,0
+L0017,Paid Search,2023-12-29,2024-01-08,2024-01-26,2024-02-22,2024-03-18,Closed Lost,0.0,12,Financial Advisory,SMB,Northeast,Rep E,,0
+L0018,Referral,2023-03-03,2023-03-24,2023-04-04,2023-04-23,2023-06-02,Closed Won,19600.0,12,Accounting,SMB,Southeast,Rep D,91.0,0
+L0019,Outbound Email,2024-07-17,2024-07-27,2024-08-11,,,Open,0.0,12,Legal,Mid-Market,Northeast,Rep E,,0
+L0020,LinkedIn Ads,2024-03-07,,,,,Open,0.0,24,Accounting,SMB,West,Rep C,,0
+L0021,Referral,2024-06-02,2024-06-20,2024-07-12,2024-07-31,2024-10-21,Closed Won,23700.0,12,Legal,Mid-Market,Northeast,Rep B,141.0,1
+L0022,Paid Search,2023-09-15,,,,,Open,0.0,12,Management Consulting,SMB,Northeast,Rep B,,0
+L0023,Inbound Organic,2024-10-16,,,,,Open,0.0,12,Legal,SMB,Southeast,Rep D,,0
+L0024,LinkedIn Ads,2024-09-01,,,,,Open,0.0,24,Legal,SMB,International,Rep C,,0
+L0025,Paid Search,2024-06-15,,,,,Open,0.0,12,Legal,SMB,West,Rep A,,0
+L0026,Outbound Email,2023-06-01,,,,,Open,0.0,36,Accounting,SMB,International,Rep B,,0
+L0027,Inbound Organic,2023-11-15,2023-11-24,,,,Open,0.0,12,Accounting,Mid-Market,Midwest,Rep E,,0
+L0028,Outbound Email,2023-02-13,2023-02-22,,,,Open,0.0,12,Financial Advisory,SMB,West,Rep D,,0
+L0029,Paid Search,2023-05-06,2023-05-28,,,,Open,0.0,36,Management Consulting,Mid-Market,Midwest,Rep D,,0
+L0030,LinkedIn Ads,2024-04-13,,,,,Open,0.0,24,Legal,Mid-Market,International,Rep A,,0
+L0031,LinkedIn Ads,2024-05-25,,,,,Open,0.0,12,Management Consulting,SMB,Midwest,Rep A,,0
+L0032,Paid Search,2024-10-14,,,,,Open,0.0,24,Accounting,Mid-Market,Southeast,Rep B,,0
+L0033,LinkedIn Ads,2023-08-28,,,,,Open,0.0,24,Accounting,SMB,Midwest,Rep E,,0
+L0034,Inbound Organic,2023-09-24,,,,,Open,0.0,12,Accounting,SMB,Midwest,Rep C,,0
+L0035,LinkedIn Ads,2023-11-17,2023-11-29,2023-12-20,2024-01-09,2024-03-11,Closed Lost,0.0,24,Financial Advisory,SMB,Northeast,Rep D,,0
+L0036,Paid Search,2023-05-29,2023-06-19,,,,Open,0.0,24,Management Consulting,Mid-Market,Southeast,Rep C,,0
+L0037,Outbound Email,2023-04-19,,,,,Open,0.0,12,Management Consulting,Enterprise,Southeast,Rep C,,0
+L0038,LinkedIn Ads,2023-11-20,2023-12-07,2023-12-19,2024-01-03,2024-02-01,Closed Won,12100.0,24,Accounting,SMB,West,Rep D,73.0,1
+L0039,LinkedIn Ads,2023-06-21,,,,,Open,0.0,12,Accounting,Mid-Market,Southeast,Rep E,,0
+L0040,Outbound Email,2024-04-04,2024-04-21,,,,Open,0.0,12,Management Consulting,Mid-Market,West,Rep C,,0
+L0041,Outbound Email,2023-10-31,,,,,Open,0.0,36,Legal,SMB,Southeast,Rep C,,0
+L0042,Paid Search,2024-07-21,,,,,Open,0.0,24,Financial Advisory,Mid-Market,West,Rep E,,0
+L0043,Paid Search,2024-04-25,,,,,Open,0.0,24,Management Consulting,Mid-Market,Northeast,Rep B,,0
+L0044,Paid Search,2023-08-19,2023-09-01,2023-09-10,2023-10-03,2023-12-16,Closed Lost,0.0,24,Legal,Enterprise,International,Rep E,,0
+L0045,Outbound Email,2024-07-20,2024-08-07,,,,Open,0.0,24,Management Consulting,Enterprise,Midwest,Rep C,,0
+L0046,Outbound Email,2024-07-01,2024-07-09,,,,Open,0.0,12,Financial Advisory,SMB,Northeast,Rep E,,0
+L0047,Outbound Email,2023-10-04,2023-10-24,,,,Open,0.0,36,Legal,SMB,Northeast,Rep C,,0
+L0048,Paid Search,2023-08-02,,,,,Open,0.0,24,Management Consulting,Mid-Market,Northeast,Rep D,,0
+L0049,Referral,2024-04-13,2024-04-22,,,,Open,0.0,24,Financial Advisory,SMB,Southeast,Rep B,,0
+L0050,Outbound Email,2023-04-26,,,,,Open,0.0,12,Accounting,SMB,West,Rep D,,0
+L0051,Paid Search,2023-06-05,2023-06-20,,,,Open,0.0,12,Financial Advisory,Enterprise,International,Rep B,,0
+L0052,Outbound Email,2023-01-08,,,,,Open,0.0,12,Accounting,SMB,West,Rep D,,0
+L0053,Outbound Email,2024-06-20,2024-07-05,2024-07-17,2024-08-03,2024-09-08,Closed Won,6100.0,12,Management Consulting,SMB,Midwest,Rep D,80.0,0
+L0054,Outbound Email,2024-04-01,2024-04-16,,,,Open,0.0,12,Management Consulting,Mid-Market,Southeast,Rep C,,0
+L0055,Outbound Email,2024-04-29,,,,,Open,0.0,24,Management Consulting,SMB,West,Rep C,,0
+L0056,Paid Search,2024-06-16,2024-07-08,,,,Open,0.0,36,Legal,SMB,West,Rep B,,0
+L0057,Inbound Organic,2023-11-11,2023-11-20,,,,Open,0.0,12,Management Consulting,Enterprise,Southeast,Rep D,,0
+L0058,Outbound Email,2024-01-09,,,,,Open,0.0,12,Accounting,SMB,International,Rep C,,0
+L0059,LinkedIn Ads,2023-04-26,2023-05-06,,,,Open,0.0,24,Accounting,SMB,Southeast,Rep C,,0
+L0060,Paid Search,2023-04-09,2023-04-17,2023-05-03,2023-05-17,2023-06-26,Closed Won,12800.0,12,Accounting,SMB,West,Rep A,78.0,1
+L0061,Inbound Organic,2024-04-03,2024-04-23,,,,Open,0.0,36,Management Consulting,Enterprise,International,Rep A,,0
+L0062,Paid Search,2023-11-18,2023-11-26,2023-12-12,,,Open,0.0,12,Legal,SMB,West,Rep A,,0
+L0063,Outbound Email,2024-01-05,2024-01-11,2024-01-21,2024-02-09,2024-04-14,Closed Lost,0.0,12,Accounting,Mid-Market,Northeast,Rep E,,0
+L0064,Paid Search,2024-06-07,,,,,Open,0.0,12,Financial Advisory,SMB,Midwest,Rep E,,0
+L0065,Outbound Email,2024-03-10,,,,,Open,0.0,36,Legal,SMB,Northeast,Rep A,,0
+L0066,Inbound Organic,2023-12-28,2024-01-08,2024-01-23,2024-02-10,2024-11-20,Closed Won,60000.0,12,Legal,Enterprise,West,Rep A,328.0,0
+L0067,Outbound Email,2023-12-31,,,,,Open,0.0,24,Legal,Mid-Market,Southeast,Rep D,,0
+L0068,Paid Search,2023-08-13,,,,,Open,0.0,12,Accounting,Enterprise,West,Rep C,,0
+L0069,Outbound Email,2023-02-01,,,,,Open,0.0,12,Management Consulting,SMB,International,Rep B,,0
+L0070,LinkedIn Ads,2023-10-31,,,,,Open,0.0,36,Legal,Mid-Market,Northeast,Rep D,,0
+L0071,Referral,2023-06-14,2023-07-02,,,,Open,0.0,12,Accounting,Enterprise,Southeast,Rep B,,0
+L0072,Paid Search,2023-10-15,2023-10-27,,,,Open,0.0,12,Financial Advisory,SMB,Midwest,Rep A,,0
+L0073,LinkedIn Ads,2024-08-04,2024-08-11,,,,Open,0.0,24,Management Consulting,SMB,Southeast,Rep B,,0
+L0074,Inbound Organic,2023-06-26,2023-07-13,2023-07-27,,,Open,0.0,36,Management Consulting,Enterprise,Northeast,Rep E,,0
+L0075,Referral,2023-02-27,2023-03-11,2023-03-27,2023-04-08,2023-05-31,Closed Lost,0.0,12,Financial Advisory,SMB,Northeast,Rep D,,0
+L0076,Outbound Email,2023-07-28,,,,,Open,0.0,12,Financial Advisory,Mid-Market,Southeast,Rep A,,0
+L0077,LinkedIn Ads,2023-08-06,2023-08-28,,,,Open,0.0,36,Legal,Enterprise,Midwest,Rep C,,0
+L0078,LinkedIn Ads,2024-03-30,2024-04-15,2024-05-02,2024-05-21,2024-07-20,Closed Lost,0.0,24,Management Consulting,SMB,Midwest,Rep E,,0
+L0079,Paid Search,2023-12-30,,,,,Open,0.0,36,Management Consulting,SMB,Northeast,Rep E,,0
+L0080,Outbound Email,2024-06-18,,,,,Open,0.0,24,Accounting,SMB,Southeast,Rep D,,0
+L0081,Outbound Email,2024-03-31,,,,,Open,0.0,24,Accounting,SMB,Southeast,Rep A,,0
+L0082,Inbound Organic,2023-10-14,2023-11-04,2023-11-26,2023-12-13,2024-01-09,Closed Won,9500.0,12,Accounting,SMB,Northeast,Rep B,87.0,1
+L0083,Inbound Organic,2024-07-08,,,,,Open,0.0,12,Management Consulting,Mid-Market,West,Rep B,,0
+L0084,Referral,2023-05-14,,,,,Open,0.0,24,Management Consulting,SMB,Southeast,Rep A,,0
+L0085,Inbound Organic,2023-01-24,,,,,Open,0.0,24,Management Consulting,Mid-Market,Midwest,Rep A,,0
+L0086,Paid Search,2023-03-22,2023-04-08,,,,Open,0.0,36,Legal,SMB,International,Rep B,,0
+L0087,Paid Search,2024-05-10,2024-05-26,2024-06-10,2024-06-25,2024-08-27,Closed Lost,0.0,24,Accounting,SMB,Midwest,Rep C,,0
+L0088,Paid Search,2023-11-13,2023-11-23,,,,Open,0.0,12,Legal,SMB,Midwest,Rep B,,0
+L0089,LinkedIn Ads,2023-05-10,,,,,Open,0.0,12,Legal,Mid-Market,Northeast,Rep C,,0
+L0090,LinkedIn Ads,2023-12-03,2023-12-17,,,,Open,0.0,24,Financial Advisory,SMB,Northeast,Rep B,,0
+L0091,Outbound Email,2023-05-05,,,,,Open,0.0,12,Financial Advisory,SMB,Northeast,Rep A,,0
+L0092,Paid Search,2024-04-22,2024-05-03,2024-05-24,2024-06-16,2024-07-24,Closed Lost,0.0,24,Financial Advisory,Enterprise,West,Rep E,,0
+L0093,Outbound Email,2023-11-05,2023-11-26,,,,Open,0.0,24,Financial Advisory,Mid-Market,West,Rep C,,0
+L0094,Outbound Email,2023-10-01,,,,,Open,0.0,12,Financial Advisory,SMB,Northeast,Rep B,,0
+L0095,LinkedIn Ads,2023-08-11,2023-08-28,,,,Open,0.0,24,Legal,Enterprise,Northeast,Rep E,,0
+L0096,LinkedIn Ads,2024-03-06,,,,,Open,0.0,24,Accounting,SMB,Southeast,Rep E,,0
+L0097,Outbound Email,2023-09-19,2023-09-30,,,,Open,0.0,36,Accounting,SMB,Midwest,Rep E,,0
+L0098,Paid Search,2023-03-20,,,,,Open,0.0,12,Legal,SMB,Midwest,Rep A,,0
+L0099,Referral,2023-04-11,2023-04-26,2023-05-07,2023-05-18,2023-07-13,Closed Lost,0.0,24,Accounting,SMB,West,Rep D,,0
+L0100,Outbound Email,2024-10-11,,,,,Open,0.0,12,Accounting,SMB,International,Rep E,,0
+L0101,Outbound Email,2024-09-10,2024-09-29,2024-10-12,,,Open,0.0,24,Financial Advisory,Mid-Market,Southeast,Rep E,,0
+L0102,Outbound Email,2024-04-25,,,,,Open,0.0,12,Accounting,SMB,Midwest,Rep B,,0
+L0103,Paid Search,2023-07-17,,,,,Open,0.0,36,Financial Advisory,Mid-Market,Midwest,Rep E,,0
+L0104,Referral,2024-10-15,2024-10-27,2024-11-18,2024-12-15,,Open,0.0,36,Management Consulting,Enterprise,Southeast,Rep C,,0
+L0105,Outbound Email,2024-06-15,2024-06-28,,,,Open,0.0,24,Management Consulting,Mid-Market,International,Rep C,,0
+L0106,Paid Search,2024-05-06,2024-05-24,,,,Open,0.0,24,Management Consulting,Mid-Market,Northeast,Rep C,,0
+L0107,Outbound Email,2023-11-06,2023-11-27,2023-12-19,,,Open,0.0,12,Legal,Mid-Market,West,Rep D,,0
+L0108,Outbound Email,2023-07-22,,,,,Open,0.0,24,Management Consulting,Enterprise,West,Rep A,,0
+L0109,Inbound Organic,2023-03-27,,,,,Open,0.0,12,Accounting,SMB,International,Rep C,,0
+L0110,Outbound Email,2024-09-07,,,,,Open,0.0,24,Financial Advisory,SMB,Midwest,Rep E,,0
+L0111,Outbound Email,2023-11-10,,,,,Open,0.0,12,Legal,Mid-Market,Southeast,Rep C,,0
+L0112,LinkedIn Ads,2023-06-06,,,,,Open,0.0,24,Accounting,Mid-Market,West,Rep B,,0
+L0113,Paid Search,2023-08-14,,,,,Open,0.0,12,Management Consulting,SMB,West,Rep A,,0
+L0114,Inbound Organic,2024-01-20,,,,,Open,0.0,24,Management Consulting,Mid-Market,Midwest,Rep C,,0
+L0115,Inbound Organic,2023-05-21,2023-06-06,2023-06-16,2023-07-01,2023-08-09,Closed Won,12700.0,24,Legal,SMB,West,Rep D,80.0,1
+L0116,Outbound Email,2024-08-06,,,,,Open,0.0,12,Management Consulting,Enterprise,Northeast,Rep C,,0
+L0117,Outbound Email,2024-06-03,2024-06-21,,,,Open,0.0,12,Accounting,SMB,Midwest,Rep E,,0
+L0118,Paid Search,2024-05-08,2024-05-21,,,,Open,0.0,24,Management Consulting,SMB,West,Rep D,,0
+L0119,Outbound Email,2023-10-28,2023-11-05,,,,Open,0.0,24,Accounting,SMB,Southeast,Rep C,,0
+L0120,Referral,2024-03-04,2024-03-26,2024-04-08,2024-04-23,2024-05-23,Closed Lost,0.0,12,Accounting,SMB,Midwest,Rep A,,0
+L0121,Paid Search,2024-01-25,2024-02-07,2024-02-29,2024-03-13,2024-04-11,Closed Won,11700.0,12,Accounting,SMB,International,Rep C,77.0,0
+L0122,Outbound Email,2024-03-21,2024-04-01,2024-04-20,2024-05-07,2024-07-18,Closed Lost,0.0,12,Legal,SMB,West,Rep A,,0
+L0123,Referral,2023-03-18,2023-03-25,2023-04-07,2023-04-25,2023-05-24,Closed Lost,0.0,24,Legal,SMB,International,Rep D,,0
+L0124,Outbound Email,2023-10-19,2023-11-01,,,,Open,0.0,24,Legal,SMB,Southeast,Rep A,,0
+L0125,LinkedIn Ads,2023-02-11,2023-02-24,,,,Open,0.0,12,Accounting,SMB,International,Rep E,,0
+L0126,LinkedIn Ads,2023-11-29,2023-12-11,,,,Open,0.0,24,Accounting,SMB,Northeast,Rep B,,0
+L0127,LinkedIn Ads,2023-08-31,2023-09-14,,,,Open,0.0,24,Legal,SMB,Midwest,Rep C,,0
+L0128,Paid Search,2023-04-29,2023-05-18,2023-06-06,2023-06-17,2023-07-31,Closed Won,9800.0,24,Accounting,SMB,Midwest,Rep A,93.0,0
+L0129,Paid Search,2023-04-01,,,,,Open,0.0,12,Management Consulting,SMB,West,Rep B,,0
+L0130,Inbound Organic,2024-01-28,,,,,Open,0.0,12,Financial Advisory,SMB,International,Rep E,,0
+L0131,Inbound Organic,2023-05-17,,,,,Open,0.0,12,Legal,SMB,West,Rep B,,0
+L0132,LinkedIn Ads,2024-09-20,,,,,Open,0.0,12,Financial Advisory,Mid-Market,Midwest,Rep C,,0
+L0133,Outbound Email,2024-01-22,,,,,Open,0.0,12,Accounting,Enterprise,Southeast,Rep E,,0
+L0134,Paid Search,2023-09-10,,,,,Open,0.0,12,Accounting,Enterprise,Midwest,Rep D,,0
+L0135,Inbound Organic,2024-02-01,2024-02-17,2024-03-08,2024-03-25,2024-06-23,Closed Lost,0.0,12,Management Consulting,Mid-Market,Midwest,Rep A,,0
+L0136,Outbound Email,2023-01-24,2023-02-09,2023-02-28,2023-03-23,2023-06-14,Closed Lost,0.0,24,Management Consulting,Mid-Market,Northeast,Rep B,,0
+L0137,LinkedIn Ads,2024-10-09,,,,,Open,0.0,12,Financial Advisory,SMB,Midwest,Rep B,,0
+L0138,LinkedIn Ads,2023-11-23,2023-12-15,,,,Open,0.0,24,Accounting,Mid-Market,West,Rep B,,0
+L0139,Outbound Email,2024-06-18,2024-07-08,,,,Open,0.0,12,Management Consulting,Mid-Market,West,Rep B,,0
+L0140,Paid Search,2023-03-17,2023-03-30,,,,Open,0.0,24,Legal,Mid-Market,West,Rep C,,0
+L0141,Outbound Email,2023-11-26,,,,,Open,0.0,12,Legal,Enterprise,Southeast,Rep B,,0
+L0142,Paid Search,2023-11-28,2023-12-13,2023-12-31,2024-01-25,2024-03-06,Closed Won,10400.0,24,Accounting,SMB,Midwest,Rep B,99.0,1
+L0143,Referral,2024-09-28,,,,,Open,0.0,24,Financial Advisory,Mid-Market,Northeast,Rep C,,0
+L0144,Referral,2024-01-12,2024-01-24,2024-02-04,2024-03-01,2024-05-24,Closed Lost,0.0,12,Accounting,Mid-Market,Southeast,Rep B,,0
+L0145,LinkedIn Ads,2023-11-19,2023-11-27,2023-12-06,2023-12-20,2024-03-23,Closed Lost,0.0,24,Management Consulting,SMB,Midwest,Rep B,,0
+L0146,Outbound Email,2023-07-18,2023-08-05,,,,Open,0.0,12,Management Consulting,Enterprise,Northeast,Rep C,,0
+L0147,Paid Search,2023-09-01,2023-09-16,,,,Open,0.0,24,Management Consulting,SMB,Northeast,Rep E,,0
+L0148,Paid Search,2023-12-12,,,,,Open,0.0,12,Management Consulting,Enterprise,West,Rep C,,0
+L0149,LinkedIn Ads,2023-11-01,2023-11-17,2023-12-01,2023-12-27,2024-03-17,Closed Won,18200.0,12,Financial Advisory,Mid-Market,Southeast,Rep C,137.0,0
+L0150,Referral,2023-01-23,,,,,Open,0.0,12,Accounting,SMB,Southeast,Rep E,,0
+L0151,Outbound Email,2024-07-16,,,,,Open,0.0,36,Accounting,Mid-Market,Northeast,Rep D,,0
+L0152,Referral,2024-09-03,,,,,Open,0.0,12,Management Consulting,SMB,Midwest,Rep B,,0
+L0153,Outbound Email,2023-04-26,2023-05-11,,,,Open,0.0,24,Legal,Mid-Market,Southeast,Rep B,,0
+L0154,Outbound Email,2023-12-28,2024-01-14,2024-02-04,2024-02-18,2024-04-29,Closed Won,10300.0,12,Accounting,Mid-Market,Midwest,Rep C,123.0,0
+L0155,LinkedIn Ads,2023-04-05,,,,,Open,0.0,12,Accounting,Mid-Market,Midwest,Rep C,,0
+L0156,Outbound Email,2024-04-06,,,,,Open,0.0,12,Legal,Enterprise,Northeast,Rep A,,0
+L0157,Outbound Email,2023-07-28,2023-08-17,2023-08-28,2023-09-24,2023-12-17,Closed Lost,0.0,36,Accounting,SMB,International,Rep A,,0
+L0158,Outbound Email,2024-03-28,,,,,Open,0.0,24,Accounting,SMB,Northeast,Rep B,,0
+L0159,LinkedIn Ads,2024-05-13,2024-05-20,2024-06-05,2024-06-29,2024-08-28,Closed Lost,0.0,12,Financial Advisory,SMB,Southeast,Rep E,,0
+L0160,Paid Search,2024-06-09,,,,,Open,0.0,24,Legal,SMB,Northeast,Rep D,,0
+L0161,Outbound Email,2023-04-04,2023-04-16,,,,Open,0.0,12,Financial Advisory,SMB,Midwest,Rep E,,0
+L0162,Paid Search,2024-09-15,2024-09-25,2024-10-11,,,Open,0.0,12,Financial Advisory,SMB,Southeast,Rep A,,0
+L0163,Referral,2023-06-23,2023-07-15,2023-08-01,2023-08-24,2023-11-15,Closed Lost,0.0,24,Accounting,SMB,West,Rep C,,0
+L0164,Outbound Email,2023-02-07,2023-02-26,,,,Open,0.0,12,Management Consulting,SMB,Southeast,Rep C,,0
+L0165,Outbound Email,2023-12-29,2024-01-10,,,,Open,0.0,12,Management Consulting,Enterprise,Midwest,Rep C,,0
+L0166,Referral,2023-09-25,,,,,Open,0.0,24,Management Consulting,SMB,Northeast,Rep C,,0
+L0167,Referral,2024-07-19,2024-08-07,2024-08-20,2024-09-09,,Open,0.0,12,Accounting,Enterprise,Northeast,Rep B,,0
+L0168,LinkedIn Ads,2024-07-04,2024-07-22,2024-08-08,2024-08-26,2024-10-29,Closed Lost,0.0,36,Accounting,SMB,Southeast,Rep A,,0
+L0169,Paid Search,2023-08-22,,,,,Open,0.0,24,Accounting,SMB,Midwest,Rep E,,0
+L0170,Outbound Email,2024-10-06,,,,,Open,0.0,24,Management Consulting,Mid-Market,Southeast,Rep E,,0
+L0171,Outbound Email,2023-08-04,2023-08-23,2023-09-04,2023-09-29,2023-11-09,Closed Won,6900.0,24,Financial Advisory,SMB,International,Rep A,97.0,1
+L0172,Paid Search,2023-12-10,,,,,Open,0.0,36,Management Consulting,SMB,West,Rep C,,0
+L0173,Outbound Email,2023-07-10,2023-07-20,2023-08-07,2023-08-30,2023-11-22,Closed Lost,0.0,12,Management Consulting,Mid-Market,International,Rep C,,0
+L0174,Paid Search,2024-09-27,2024-10-19,2024-11-08,,,Open,0.0,24,Financial Advisory,SMB,Southeast,Rep D,,0
+L0175,LinkedIn Ads,2023-05-13,2023-05-26,2023-06-07,2023-06-19,2023-07-29,Closed Won,9200.0,24,Management Consulting,SMB,West,Rep E,77.0,1
+L0176,Paid Search,2023-02-14,,,,,Open,0.0,36,Accounting,Mid-Market,Midwest,Rep C,,0
+L0177,LinkedIn Ads,2023-10-30,2023-11-16,2023-12-06,,,Open,0.0,12,Financial Advisory,SMB,Midwest,Rep D,,0
+L0178,Outbound Email,2024-10-27,2024-11-14,,,,Open,0.0,24,Legal,Mid-Market,International,Rep E,,0
+L0179,Outbound Email,2024-08-31,,,,,Open,0.0,24,Accounting,SMB,Midwest,Rep E,,0
+L0180,Outbound Email,2024-05-27,2024-06-10,,,,Open,0.0,12,Legal,Enterprise,International,Rep B,,0
+L0181,Paid Search,2024-08-31,2024-09-06,,,,Open,0.0,36,Financial Advisory,Mid-Market,West,Rep E,,0
+L0182,Outbound Email,2024-09-01,2024-09-15,,,,Open,0.0,12,Accounting,Enterprise,Northeast,Rep C,,0
+L0183,Outbound Email,2023-12-11,,,,,Open,0.0,12,Legal,Mid-Market,West,Rep A,,0
+L0184,Outbound Email,2023-08-21,2023-09-06,,,,Open,0.0,24,Accounting,SMB,Midwest,Rep D,,0
+L0185,Outbound Email,2024-06-11,,,,,Open,0.0,12,Accounting,Mid-Market,International,Rep E,,0
+L0186,Referral,2024-03-29,2024-04-13,2024-04-30,2024-05-19,2024-06-21,Closed Won,23700.0,12,Accounting,SMB,West,Rep B,84.0,0
+L0187,Outbound Email,2023-09-26,2023-10-10,,,,Open,0.0,12,Management Consulting,Mid-Market,Northeast,Rep C,,0
+L0188,Inbound Organic,2023-03-25,2023-04-07,2023-04-25,2023-05-21,2023-08-01,Closed Won,18800.0,12,Financial Advisory,Mid-Market,Northeast,Rep B,129.0,0
+L0189,Outbound Email,2024-05-26,2024-06-01,,,,Open,0.0,24,Accounting,SMB,Northeast,Rep A,,0
+L0190,Paid Search,2023-07-15,2023-07-24,2023-08-15,2023-09-02,2023-10-12,Closed Lost,0.0,36,Accounting,Enterprise,Midwest,Rep E,,0
+L0191,LinkedIn Ads,2024-09-27,2024-10-05,,,,Open,0.0,24,Accounting,SMB,Northeast,Rep A,,0
+L0192,Outbound Email,2023-06-30,2023-07-17,2023-08-05,2023-08-22,2023-09-23,Closed Lost,0.0,12,Accounting,Mid-Market,West,Rep C,,0
+L0193,Referral,2023-04-14,2023-04-26,2023-05-14,2023-05-26,2023-07-10,Closed Lost,0.0,24,Legal,Mid-Market,Midwest,Rep A,,0
+L0194,Inbound Organic,2024-07-20,2024-07-26,2024-08-10,2024-08-23,2024-10-01,Closed Lost,0.0,36,Management Consulting,SMB,West,Rep D,,0
+L0195,Referral,2023-05-05,2023-05-12,2023-05-31,2023-06-19,2023-09-23,Closed Lost,0.0,24,Management Consulting,Mid-Market,Northeast,Rep E,,0
+L0196,Outbound Email,2023-05-22,,,,,Open,0.0,12,Legal,Mid-Market,Midwest,Rep D,,0
+L0197,Outbound Email,2024-02-09,2024-02-21,,,,Open,0.0,12,Legal,SMB,Northeast,Rep D,,0
+L0198,Paid Search,2024-08-19,2024-08-28,,,,Open,0.0,36,Accounting,Mid-Market,International,Rep E,,0
+L0199,Outbound Email,2023-06-02,2023-06-11,2023-07-03,2023-07-24,2023-09-11,Closed Lost,0.0,36,Accounting,SMB,Northeast,Rep E,,0
+L0200,Paid Search,2023-08-17,2023-09-03,,,,Open,0.0,12,Financial Advisory,Mid-Market,Northeast,Rep E,,0
+L0201,LinkedIn Ads,2024-06-14,2024-06-29,,,,Open,0.0,24,Management Consulting,SMB,Northeast,Rep B,,0
+L0202,LinkedIn Ads,2024-10-16,2024-10-23,2024-11-10,2024-11-23,,Open,0.0,12,Financial Advisory,Enterprise,West,Rep C,,0
+L0203,Referral,2023-12-03,2023-12-21,2024-01-05,2024-01-19,2024-10-08,Closed Won,77800.0,12,Financial Advisory,Enterprise,Northeast,Rep E,310.0,0
+L0204,Paid Search,2023-04-29,,,,,Open,0.0,24,Management Consulting,SMB,Midwest,Rep B,,0
+L0205,Outbound Email,2023-01-15,,,,,Open,0.0,24,Financial Advisory,SMB,West,Rep D,,0
+L0206,Outbound Email,2023-06-23,,,,,Open,0.0,12,Legal,Mid-Market,West,Rep A,,0
+L0207,Paid Search,2023-04-21,,,,,Open,0.0,36,Accounting,Mid-Market,Northeast,Rep E,,0
+L0208,LinkedIn Ads,2024-04-10,,,,,Open,0.0,24,Accounting,SMB,Northeast,Rep D,,0
+L0209,Outbound Email,2023-04-14,2023-04-21,,,,Open,0.0,12,Accounting,SMB,Southeast,Rep D,,0
+L0210,LinkedIn Ads,2023-12-05,2023-12-16,,,,Open,0.0,24,Accounting,SMB,Northeast,Rep E,,0
+L0211,Paid Search,2024-04-21,2024-05-12,,,,Open,0.0,24,Legal,Enterprise,West,Rep B,,0
+L0212,Referral,2024-01-22,2024-02-10,2024-02-22,,,Open,0.0,24,Management Consulting,SMB,Southeast,Rep C,,0
+L0213,LinkedIn Ads,2023-06-04,2023-06-18,,,,Open,0.0,36,Management Consulting,Enterprise,Southeast,Rep E,,0
+L0214,Outbound Email,2024-07-01,2024-07-22,,,,Open,0.0,24,Management Consulting,SMB,Northeast,Rep A,,0
+L0215,Outbound Email,2024-05-05,2024-05-16,,,,Open,0.0,12,Accounting,Enterprise,Midwest,Rep E,,0
+L0216,LinkedIn Ads,2024-05-21,,,,,Open,0.0,12,Management Consulting,SMB,Northeast,Rep B,,0
+L0217,Outbound Email,2023-04-20,2023-04-28,,,,Open,0.0,24,Legal,SMB,West,Rep C,,0
+L0218,LinkedIn Ads,2023-04-15,2023-04-26,2023-05-13,2023-06-09,2023-07-27,Closed Lost,0.0,36,Accounting,Enterprise,Northeast,Rep C,,0
+L0219,Paid Search,2024-09-22,,,,,Open,0.0,12,Accounting,Enterprise,International,Rep D,,0
+L0220,Outbound Email,2023-10-10,,,,,Open,0.0,12,Legal,SMB,West,Rep E,,0
+L0221,Outbound Email,2023-08-11,,,,,Open,0.0,24,Accounting,SMB,Northeast,Rep B,,0
+L0222,Outbound Email,2023-11-27,,,,,Open,0.0,12,Management Consulting,SMB,Northeast,Rep A,,0
+L0223,Referral,2024-03-30,2024-04-05,2024-04-16,2024-05-04,2024-06-13,Closed Won,29100.0,12,Management Consulting,SMB,Southeast,Rep C,75.0,0
+L0224,Paid Search,2024-10-07,,,,,Open,0.0,36,Management Consulting,SMB,Northeast,Rep D,,0
+L0225,Outbound Email,2023-07-31,2023-08-07,2023-08-23,2023-09-12,2023-11-26,Closed Lost,0.0,24,Accounting,Enterprise,Northeast,Rep D,,0
+L0226,Referral,2024-09-20,2024-10-12,,,,Open,0.0,36,Management Consulting,SMB,West,Rep D,,0
+L0227,LinkedIn Ads,2023-01-26,2023-02-16,2023-03-01,,,Open,0.0,24,Management Consulting,Mid-Market,Midwest,Rep B,,0
+L0228,LinkedIn Ads,2023-12-29,2024-01-20,2024-01-29,,,Open,0.0,12,Accounting,SMB,Northeast,Rep E,,0
+L0229,Inbound Organic,2024-03-09,2024-03-31,,,,Open,0.0,36,Management Consulting,SMB,Midwest,Rep A,,0
+L0230,Outbound Email,2023-04-03,,,,,Open,0.0,12,Legal,Mid-Market,Northeast,Rep A,,0
+L0231,Outbound Email,2023-04-26,2023-05-04,2023-05-14,2023-05-27,2023-06-30,Closed Lost,0.0,12,Legal,SMB,International,Rep A,,0
+L0232,LinkedIn Ads,2023-10-21,2023-11-03,2023-11-20,,,Open,0.0,36,Accounting,Mid-Market,Northeast,Rep E,,0
+L0233,Outbound Email,2024-10-13,2024-10-31,2024-11-09,2024-11-25,2024-12-29,Closed Lost,0.0,24,Legal,SMB,West,Rep A,,0
+L0234,Paid Search,2024-02-05,,,,,Open,0.0,36,Accounting,Enterprise,West,Rep D,,0
+L0235,Outbound Email,2024-09-25,,,,,Open,0.0,12,Accounting,Mid-Market,Northeast,Rep E,,0
+L0236,Outbound Email,2024-07-01,,,,,Open,0.0,36,Accounting,Enterprise,Northeast,Rep D,,0
+L0237,Outbound Email,2023-11-16,,,,,Open,0.0,24,Financial Advisory,SMB,Southeast,Rep E,,0
+L0238,LinkedIn Ads,2024-06-19,,,,,Open,0.0,24,Accounting,SMB,West,Rep A,,0
+L0239,Outbound Email,2023-01-19,2023-01-27,,,,Open,0.0,36,Legal,SMB,Midwest,Rep C,,0
+L0240,Outbound Email,2023-04-05,,,,,Open,0.0,12,Legal,Mid-Market,Midwest,Rep C,,0
+L0241,Referral,2024-07-18,2024-08-05,2024-08-22,2024-09-05,2024-10-22,Closed Lost,0.0,24,Financial Advisory,SMB,West,Rep D,,0
+L0242,Outbound Email,2024-06-26,,,,,Open,0.0,24,Legal,SMB,West,Rep D,,0
+L0243,Outbound Email,2023-06-25,,,,,Open,0.0,24,Financial Advisory,SMB,Midwest,Rep C,,0
+L0244,Outbound Email,2023-12-17,2024-01-07,,,,Open,0.0,36,Accounting,SMB,Midwest,Rep B,,0
+L0245,Outbound Email,2024-02-15,2024-03-01,,,,Open,0.0,24,Accounting,SMB,West,Rep A,,0
+L0246,Outbound Email,2024-08-14,,,,,Open,0.0,12,Legal,SMB,Northeast,Rep C,,0
+L0247,Paid Search,2024-02-12,,,,,Open,0.0,12,Legal,SMB,West,Rep B,,0
+L0248,Outbound Email,2023-10-18,,,,,Open,0.0,36,Management Consulting,Mid-Market,Northeast,Rep C,,0
+L0249,Referral,2023-09-27,2023-10-07,,,,Open,0.0,36,Financial Advisory,SMB,Northeast,Rep D,,0
+L0250,Inbound Organic,2023-10-25,2023-11-15,2023-11-26,2023-12-11,2024-02-25,Closed Lost,0.0,36,Legal,SMB,West,Rep C,,0
+L0251,Outbound Email,2024-03-22,,,,,Open,0.0,12,Financial Advisory,Mid-Market,Southeast,Rep C,,0
+L0252,Outbound Email,2024-08-14,,,,,Open,0.0,12,Legal,Mid-Market,Northeast,Rep A,,0
+L0253,Outbound Email,2023-11-09,,,,,Open,0.0,24,Accounting,SMB,Northeast,Rep D,,0
+L0254,Paid Search,2023-07-05,2023-07-19,,,,Open,0.0,24,Legal,Mid-Market,Midwest,Rep C,,0
+L0255,Outbound Email,2023-06-27,2023-07-04,,,,Open,0.0,12,Accounting,Enterprise,West,Rep A,,0
+L0256,Referral,2024-05-25,2024-06-13,2024-06-25,2024-07-17,2024-10-29,Closed Won,31000.0,24,Management Consulting,Mid-Market,Northeast,Rep B,157.0,1
+L0257,Paid Search,2024-07-10,2024-07-31,,,,Open,0.0,12,Accounting,Enterprise,Northeast,Rep D,,0
+L0258,Paid Search,2023-04-02,,,,,Open,0.0,12,Legal,Mid-Market,Midwest,Rep E,,0
+L0259,LinkedIn Ads,2023-03-05,2023-03-20,,,,Open,0.0,12,Legal,SMB,International,Rep C,,0
+L0260,Inbound Organic,2024-02-04,,,,,Open,0.0,12,Accounting,SMB,Northeast,Rep E,,0
+L0261,Outbound Email,2023-05-01,,,,,Open,0.0,12,Accounting,Mid-Market,International,Rep A,,0
+L0262,LinkedIn Ads,2024-07-15,2024-07-22,2024-08-07,2024-08-25,2024-11-11,Closed Lost,0.0,36,Management Consulting,Enterprise,International,Rep B,,0
+L0263,Outbound Email,2023-08-17,2023-08-27,,,,Open,0.0,24,Accounting,SMB,Southeast,Rep E,,0
+L0264,Inbound Organic,2023-04-29,,,,,Open,0.0,36,Legal,SMB,West,Rep A,,0
+L0265,LinkedIn Ads,2024-09-18,2024-10-05,,,,Open,0.0,12,Legal,Mid-Market,West,Rep D,,0
+L0266,Paid Search,2023-05-13,2023-05-26,2023-06-13,2023-07-01,2023-08-23,Closed Lost,0.0,12,Accounting,SMB,Midwest,Rep B,,0
+L0267,Outbound Email,2023-07-30,2023-08-08,,,,Open,0.0,12,Accounting,Mid-Market,Southeast,Rep B,,0
+L0268,Inbound Organic,2023-05-05,,,,,Open,0.0,24,Management Consulting,Mid-Market,West,Rep C,,0
+L0269,LinkedIn Ads,2023-04-09,,,,,Open,0.0,12,Financial Advisory,Mid-Market,West,Rep B,,0
+L0270,LinkedIn Ads,2023-01-22,2023-02-11,,,,Open,0.0,24,Accounting,Enterprise,West,Rep E,,0
+L0271,Inbound Organic,2023-02-24,2023-03-03,2023-03-15,,,Open,0.0,24,Financial Advisory,Mid-Market,International,Rep E,,0
+L0272,Outbound Email,2023-05-19,2023-06-01,,,,Open,0.0,36,Management Consulting,Mid-Market,Midwest,Rep C,,0
+L0273,Outbound Email,2023-02-22,,,,,Open,0.0,12,Management Consulting,Mid-Market,West,Rep C,,0
+L0274,LinkedIn Ads,2024-02-01,,,,,Open,0.0,24,Management Consulting,Mid-Market,West,Rep A,,0
+L0275,Outbound Email,2024-04-12,,,,,Open,0.0,12,Management Consulting,Enterprise,Northeast,Rep B,,0
+L0276,Outbound Email,2023-10-07,,,,,Open,0.0,12,Management Consulting,SMB,Northeast,Rep A,,0
+L0277,Outbound Email,2023-08-23,,,,,Open,0.0,24,Legal,Mid-Market,Southeast,Rep E,,0
+L0278,Outbound Email,2023-12-05,2023-12-13,2024-01-03,2024-01-19,2024-03-02,Closed Lost,0.0,24,Legal,SMB,West,Rep B,,0
+L0279,Referral,2024-08-19,2024-08-29,2024-09-09,,,Open,0.0,24,Legal,Enterprise,Southeast,Rep B,,0
+L0280,LinkedIn Ads,2024-08-02,2024-08-19,,,,Open,0.0,12,Accounting,Mid-Market,West,Rep E,,0
+L0281,Outbound Email,2023-02-13,2023-02-27,,,,Open,0.0,36,Management Consulting,SMB,Northeast,Rep D,,0
+L0282,LinkedIn Ads,2023-05-24,2023-06-02,2023-06-23,,,Open,0.0,36,Accounting,SMB,Southeast,Rep D,,0
+L0283,LinkedIn Ads,2023-06-27,2023-07-14,,,,Open,0.0,12,Accounting,SMB,Midwest,Rep A,,0
+L0284,Paid Search,2023-07-06,2023-07-18,2023-08-03,2023-08-25,2023-09-30,Closed Lost,0.0,36,Accounting,Mid-Market,Northeast,Rep C,,0
+L0285,Inbound Organic,2024-01-11,2024-01-30,2024-02-11,2024-02-22,2024-04-03,Closed Won,13100.0,12,Accounting,SMB,International,Rep C,83.0,0
+L0286,Inbound Organic,2023-10-20,2023-11-03,,,,Open,0.0,24,Management Consulting,SMB,Northeast,Rep B,,0
+L0287,Outbound Email,2023-02-18,,,,,Open,0.0,36,Management Consulting,Enterprise,International,Rep D,,0
+L0288,Outbound Email,2023-09-26,2023-10-12,,,,Open,0.0,24,Legal,Mid-Market,Northeast,Rep E,,0
+L0289,LinkedIn Ads,2023-12-14,,,,,Open,0.0,24,Accounting,SMB,International,Rep B,,0
+L0290,LinkedIn Ads,2023-03-31,,,,,Open,0.0,12,Legal,SMB,Midwest,Rep B,,0
+L0291,LinkedIn Ads,2024-07-21,2024-07-30,,,,Open,0.0,24,Legal,Enterprise,Northeast,Rep B,,0
+L0292,Paid Search,2023-02-21,2023-03-12,2023-03-25,2023-04-08,2023-06-13,Closed Won,12200.0,24,Management Consulting,Mid-Market,Northeast,Rep E,112.0,0
+L0293,LinkedIn Ads,2024-09-20,,,,,Open,0.0,12,Legal,Mid-Market,Northeast,Rep A,,0
+L0294,Outbound Email,2023-03-29,,,,,Open,0.0,12,Legal,SMB,Midwest,Rep E,,0
+L0295,Outbound Email,2024-07-28,,,,,Open,0.0,24,Legal,SMB,West,Rep D,,0
+L0296,Outbound Email,2024-09-07,2024-09-14,2024-09-24,,,Open,0.0,24,Financial Advisory,SMB,Southeast,Rep C,,0
+L0297,Outbound Email,2024-10-20,2024-10-27,,,,Open,0.0,24,Management Consulting,Mid-Market,Southeast,Rep C,,0
+L0298,Outbound Email,2024-06-30,2024-07-21,,,,Open,0.0,36,Legal,SMB,Midwest,Rep E,,0
+L0299,Paid Search,2024-06-16,2024-06-24,2024-07-08,,,Open,0.0,24,Legal,SMB,Midwest,Rep D,,0
+L0300,Outbound Email,2024-03-15,,,,,Open,0.0,12,Accounting,Mid-Market,West,Rep B,,0
+L0301,Outbound Email,2024-06-15,,,,,Open,0.0,12,Financial Advisory,Enterprise,Midwest,Rep A,,0
+L0302,LinkedIn Ads,2023-04-22,,,,,Open,0.0,24,Legal,Mid-Market,West,Rep D,,0
+L0303,Paid Search,2023-12-20,2024-01-09,2024-01-19,2024-02-10,2024-03-16,Closed Won,11600.0,24,Accounting,SMB,International,Rep A,87.0,0
+L0304,Outbound Email,2023-12-09,2023-12-20,,,,Open,0.0,24,Financial Advisory,SMB,Southeast,Rep A,,0
+L0305,Referral,2024-08-07,,,,,Open,0.0,24,Management Consulting,SMB,Northeast,Rep E,,0
+L0306,Inbound Organic,2023-11-13,2023-12-04,,,,Open,0.0,24,Accounting,SMB,Northeast,Rep C,,0
+L0307,LinkedIn Ads,2023-10-03,,,,,Open,0.0,24,Accounting,Mid-Market,Midwest,Rep D,,0
+L0308,Paid Search,2024-03-13,,,,,Open,0.0,24,Accounting,SMB,Southeast,Rep B,,0
+L0309,Outbound Email,2023-07-18,2023-08-02,2023-08-12,,,Open,0.0,12,Management Consulting,Mid-Market,International,Rep A,,0
+L0310,Inbound Organic,2023-04-26,2023-05-08,,,,Open,0.0,24,Accounting,Enterprise,Midwest,Rep A,,0
+L0311,Outbound Email,2023-11-21,2023-12-01,,,,Open,0.0,24,Financial Advisory,Enterprise,Midwest,Rep B,,0
+L0312,Inbound Organic,2023-10-20,2023-11-05,,,,Open,0.0,12,Financial Advisory,SMB,West,Rep A,,0
+L0313,LinkedIn Ads,2023-06-25,2023-07-15,2023-07-24,,,Open,0.0,24,Legal,SMB,Northeast,Rep C,,0
+L0314,Outbound Email,2023-09-23,2023-10-12,,,,Open,0.0,24,Management Consulting,SMB,West,Rep B,,0
+L0315,Outbound Email,2023-09-22,2023-10-13,2023-11-04,,,Open,0.0,24,Accounting,SMB,Northeast,Rep C,,0
+L0316,Paid Search,2023-08-30,,,,,Open,0.0,24,Accounting,SMB,Midwest,Rep C,,0
+L0317,LinkedIn Ads,2023-09-30,2023-10-17,,,,Open,0.0,12,Management Consulting,SMB,International,Rep B,,0
+L0318,Outbound Email,2024-04-15,,,,,Open,0.0,12,Accounting,Mid-Market,West,Rep C,,0
+L0319,Paid Search,2023-08-08,,,,,Open,0.0,12,Accounting,SMB,West,Rep A,,0
+L0320,Referral,2024-10-04,2024-10-15,,,,Open,0.0,12,Legal,Enterprise,Southeast,Rep B,,0
+L0321,LinkedIn Ads,2024-09-15,2024-09-23,,,,Open,0.0,24,Accounting,SMB,West,Rep E,,0
+L0322,LinkedIn Ads,2023-11-23,,,,,Open,0.0,24,Legal,SMB,Midwest,Rep E,,0
+L0323,Outbound Email,2023-08-30,,,,,Open,0.0,24,Management Consulting,SMB,Midwest,Rep C,,0
+L0324,Paid Search,2023-12-19,,,,,Open,0.0,12,Management Consulting,SMB,Northeast,Rep E,,0
+L0325,Outbound Email,2024-08-01,,,,,Open,0.0,12,Management Consulting,SMB,Northeast,Rep C,,0
+L0326,Referral,2024-03-23,,,,,Open,0.0,12,Financial Advisory,Enterprise,Midwest,Rep A,,0
+L0327,Outbound Email,2024-07-01,,,,,Open,0.0,24,Legal,SMB,Northeast,Rep E,,0
+L0328,LinkedIn Ads,2023-12-18,,,,,Open,0.0,12,Financial Advisory,SMB,West,Rep C,,0
+L0329,Outbound Email,2024-03-08,,,,,Open,0.0,24,Legal,Mid-Market,West,Rep D,,0
+L0330,Outbound Email,2023-08-02,2023-08-24,2023-09-07,,,Open,0.0,24,Accounting,SMB,International,Rep D,,0
+L0331,Paid Search,2024-05-18,2024-05-29,2024-06-17,,,Open,0.0,24,Financial Advisory,Mid-Market,Northeast,Rep B,,0
+L0332,LinkedIn Ads,2023-06-06,,,,,Open,0.0,12,Accounting,SMB,International,Rep D,,0
+L0333,LinkedIn Ads,2024-04-21,2024-05-09,,,,Open,0.0,12,Accounting,Mid-Market,Northeast,Rep C,,0
+L0334,Inbound Organic,2024-08-09,2024-08-28,2024-09-18,2024-10-13,2024-11-19,Closed Lost,0.0,24,Accounting,SMB,Midwest,Rep B,,0
+L0335,Inbound Organic,2023-04-21,,,,,Open,0.0,24,Legal,SMB,West,Rep B,,0
+L0336,Referral,2024-02-22,2024-03-01,2024-03-12,2024-04-02,2024-06-09,Closed Lost,0.0,12,Legal,Mid-Market,Northeast,Rep D,,0
+L0337,Outbound Email,2023-03-26,,,,,Open,0.0,36,Legal,Enterprise,Northeast,Rep B,,0
+L0338,LinkedIn Ads,2024-05-12,,,,,Open,0.0,24,Financial Advisory,SMB,Northeast,Rep A,,0
+L0339,Referral,2023-03-18,2023-04-07,2023-04-27,2023-05-21,2023-09-07,Closed Won,18800.0,12,Accounting,Mid-Market,Midwest,Rep E,173.0,0
+L0340,Outbound Email,2024-09-26,,,,,Open,0.0,12,Legal,SMB,West,Rep B,,0
+L0341,Outbound Email,2023-04-24,2023-05-01,2023-05-20,2023-06-06,2023-07-13,Closed Lost,0.0,12,Legal,SMB,Northeast,Rep D,,0
+L0342,Paid Search,2024-10-09,,,,,Open,0.0,12,Management Consulting,SMB,Northeast,Rep D,,0
+L0343,LinkedIn Ads,2024-06-29,,,,,Open,0.0,12,Accounting,Mid-Market,Midwest,Rep E,,0
+L0344,LinkedIn Ads,2024-02-03,2024-02-14,,,,Open,0.0,24,Accounting,SMB,Northeast,Rep D,,0
+L0345,Inbound Organic,2024-06-18,2024-06-28,2024-07-19,,,Open,0.0,12,Legal,Mid-Market,West,Rep D,,0
+L0346,Paid Search,2024-06-25,,,,,Open,0.0,36,Management Consulting,SMB,International,Rep E,,0
+L0347,LinkedIn Ads,2024-10-02,2024-10-10,2024-10-20,,,Open,0.0,36,Management Consulting,Enterprise,West,Rep E,,0
+L0348,Outbound Email,2023-07-09,,,,,Open,0.0,12,Management Consulting,Mid-Market,West,Rep A,,0
+L0349,LinkedIn Ads,2024-01-31,2024-02-15,,,,Open,0.0,12,Management Consulting,SMB,Midwest,Rep D,,0
+L0350,Outbound Email,2023-03-26,2023-04-10,,,,Open,0.0,24,Legal,SMB,West,Rep A,,0
+L0351,Paid Search,2024-02-24,2024-03-10,2024-03-21,2024-04-09,2024-07-12,Closed Lost,0.0,36,Accounting,SMB,Northeast,Rep E,,0
+L0352,Referral,2023-05-17,2023-05-24,2023-06-13,2023-06-26,2024-01-21,Closed Won,93700.0,36,Accounting,Enterprise,Northeast,Rep A,249.0,0
+L0353,Outbound Email,2024-01-05,,,,,Open,0.0,12,Accounting,SMB,Midwest,Rep B,,0
+L0354,Outbound Email,2024-01-13,2024-01-22,,,,Open,0.0,12,Legal,Mid-Market,Northeast,Rep A,,0
+L0355,Referral,2023-11-15,2023-12-01,2023-12-15,2024-01-02,2024-03-28,Closed Lost,0.0,12,Legal,SMB,International,Rep D,,0
+L0356,Outbound Email,2023-12-13,,,,,Open,0.0,24,Legal,Mid-Market,West,Rep A,,0
+L0357,LinkedIn Ads,2024-06-06,2024-06-21,2024-07-07,2024-07-31,2024-09-10,Closed Won,16700.0,24,Legal,SMB,International,Rep A,96.0,0
+L0358,LinkedIn Ads,2024-06-28,2024-07-11,2024-07-27,2024-08-09,2024-10-18,Closed Won,15000.0,24,Legal,Mid-Market,Southeast,Rep C,112.0,0
+L0359,Paid Search,2023-11-29,2023-12-09,,,,Open,0.0,24,Management Consulting,Enterprise,Midwest,Rep E,,0
+L0360,Outbound Email,2024-02-09,2024-02-25,2024-03-10,2024-03-23,2024-05-28,Closed Lost,0.0,12,Management Consulting,SMB,West,Rep C,,0
+L0361,Paid Search,2024-09-24,2024-10-09,2024-10-19,,,Open,0.0,24,Legal,Mid-Market,Northeast,Rep C,,0
+L0362,Outbound Email,2023-04-12,2023-04-22,,,,Open,0.0,12,Legal,SMB,Midwest,Rep D,,0
+L0363,Paid Search,2023-04-10,,,,,Open,0.0,24,Management Consulting,SMB,Midwest,Rep C,,0
+L0364,Outbound Email,2023-03-20,,,,,Open,0.0,24,Management Consulting,Enterprise,International,Rep B,,0
+L0365,LinkedIn Ads,2024-03-27,2024-04-06,2024-04-24,,,Open,0.0,24,Legal,Mid-Market,West,Rep C,,0
+L0366,LinkedIn Ads,2023-10-21,2023-10-31,2023-11-09,2023-11-24,2024-01-30,Closed Won,20400.0,12,Legal,Mid-Market,Northeast,Rep A,101.0,0
+L0367,Outbound Email,2024-06-12,2024-06-25,2024-07-08,2024-07-19,2024-08-24,Closed Won,6800.0,24,Management Consulting,SMB,Midwest,Rep B,73.0,0
+L0368,Outbound Email,2024-04-05,2024-04-19,2024-04-29,2024-05-16,2024-08-04,Closed Lost,0.0,24,Management Consulting,SMB,Midwest,Rep D,,0
+L0369,Outbound Email,2023-09-02,2023-09-18,2023-10-05,,,Open,0.0,12,Accounting,SMB,Northeast,Rep B,,0
+L0370,Outbound Email,2024-09-04,2024-09-18,2024-10-04,2024-10-31,,Open,0.0,12,Legal,Mid-Market,Southeast,Rep A,,0
+L0371,Outbound Email,2024-06-05,,,,,Open,0.0,24,Financial Advisory,SMB,Southeast,Rep A,,0
+L0372,Inbound Organic,2023-07-20,,,,,Open,0.0,12,Accounting,SMB,Northeast,Rep E,,0
+L0373,LinkedIn Ads,2023-09-21,2023-10-07,2023-10-22,,,Open,0.0,12,Financial Advisory,SMB,Midwest,Rep B,,0
+L0374,Paid Search,2023-08-20,,,,,Open,0.0,12,Accounting,SMB,Northeast,Rep A,,0
+L0375,Inbound Organic,2023-05-08,2023-05-26,2023-06-16,,,Open,0.0,12,Legal,SMB,Midwest,Rep D,,0
+L0376,Outbound Email,2023-05-02,,,,,Open,0.0,12,Legal,SMB,Northeast,Rep C,,0
+L0377,Paid Search,2024-09-27,2024-10-16,2024-11-03,2024-11-27,,Open,0.0,24,Accounting,Enterprise,West,Rep C,,0
+L0378,Referral,2023-10-31,2023-11-10,2023-11-28,2023-12-21,2024-01-26,Closed Lost,0.0,12,Financial Advisory,Mid-Market,Northeast,Rep E,,0
+L0379,Paid Search,2023-10-02,,,,,Open,0.0,24,Legal,SMB,International,Rep B,,0
+L0380,LinkedIn Ads,2024-05-15,,,,,Open,0.0,12,Financial Advisory,Mid-Market,Northeast,Rep C,,0
+L0381,LinkedIn Ads,2023-12-28,,,,,Open,0.0,12,Accounting,Mid-Market,Midwest,Rep D,,0
+L0382,Outbound Email,2024-09-27,,,,,Open,0.0,12,Financial Advisory,SMB,Southeast,Rep D,,0
+L0383,LinkedIn Ads,2024-06-16,2024-06-25,,,,Open,0.0,24,Financial Advisory,SMB,Northeast,Rep B,,0
+L0384,Inbound Organic,2023-11-22,2023-12-06,2023-12-28,2024-01-08,2024-02-07,Closed Won,11700.0,36,Legal,SMB,Midwest,Rep D,77.0,1
+L0385,Inbound Organic,2023-09-28,,,,,Open,0.0,12,Accounting,SMB,West,Rep D,,0
+L0386,Outbound Email,2024-10-24,,,,,Open,0.0,12,Management Consulting,Mid-Market,International,Rep A,,0
+L0387,Paid Search,2024-05-07,,,,,Open,0.0,12,Legal,Enterprise,Southeast,Rep A,,0
+L0388,Outbound Email,2024-10-05,,,,,Open,0.0,12,Financial Advisory,SMB,Northeast,Rep D,,0
+L0389,Inbound Organic,2023-04-11,2023-04-29,,,,Open,0.0,24,Legal,Mid-Market,West,Rep A,,0
+L0390,Outbound Email,2024-08-02,2024-08-22,2024-08-31,,,Open,0.0,12,Accounting,SMB,Midwest,Rep E,,0
+L0391,Inbound Organic,2024-03-11,2024-03-17,2024-04-01,2024-04-21,2024-07-28,Closed Won,16100.0,36,Accounting,Mid-Market,Northeast,Rep A,139.0,0
+L0392,Referral,2023-04-14,2023-04-23,2023-05-11,2023-05-31,2023-07-02,Closed Lost,0.0,24,Management Consulting,Mid-Market,West,Rep E,,0
+L0393,Outbound Email,2024-01-29,2024-02-14,,,,Open,0.0,24,Financial Advisory,SMB,Midwest,Rep D,,0
+L0394,Outbound Email,2024-04-15,2024-04-23,2024-05-09,2024-05-30,2024-06-29,Closed Lost,0.0,24,Accounting,SMB,Midwest,Rep C,,0
+L0395,Referral,2023-01-13,2023-01-22,2023-02-04,2023-03-02,2023-06-23,Closed Won,20500.0,12,Management Consulting,Mid-Market,Southeast,Rep B,161.0,0
+L0396,Outbound Email,2023-11-09,,,,,Open,0.0,24,Financial Advisory,Enterprise,Southeast,Rep B,,0
+L0397,LinkedIn Ads,2024-07-16,,,,,Open,0.0,12,Accounting,SMB,Northeast,Rep D,,0
+L0398,Inbound Organic,2023-08-07,2023-08-27,2023-09-09,2023-09-29,2023-11-08,Closed Won,13300.0,24,Accounting,SMB,West,Rep D,93.0,1
+L0399,LinkedIn Ads,2023-11-11,,,,,Open,0.0,24,Management Consulting,SMB,Northeast,Rep B,,0
+L0400,Outbound Email,2023-11-03,2023-11-21,2023-12-12,2023-12-27,2024-03-12,Closed Won,5800.0,12,Management Consulting,Mid-Market,West,Rep C,130.0,0
+L0401,LinkedIn Ads,2023-08-11,2023-09-01,,,,Open,0.0,24,Accounting,Mid-Market,West,Rep E,,0
+L0402,Outbound Email,2024-09-16,2024-10-08,,,,Open,0.0,12,Financial Advisory,Mid-Market,West,Rep B,,0
+L0403,Inbound Organic,2024-06-17,2024-07-06,2024-07-26,2024-08-19,2024-11-19,Closed Won,14900.0,12,Legal,Mid-Market,Northeast,Rep D,155.0,0
+L0404,Outbound Email,2023-04-06,,,,,Open,0.0,24,Financial Advisory,Enterprise,Northeast,Rep A,,0
+L0405,Outbound Email,2024-10-30,2024-11-09,,,,Open,0.0,12,Financial Advisory,Mid-Market,Midwest,Rep E,,0
+L0406,Outbound Email,2024-08-22,,,,,Open,0.0,36,Management Consulting,SMB,Midwest,Rep A,,0
+L0407,Inbound Organic,2023-07-30,2023-08-16,2023-08-25,2023-09-15,2023-11-27,Closed Lost,0.0,24,Legal,Mid-Market,International,Rep B,,0
+L0408,Outbound Email,2024-07-24,2024-08-07,,,,Open,0.0,24,Accounting,SMB,Southeast,Rep C,,0
+L0409,Referral,2023-04-03,2023-04-20,2023-05-12,2023-06-06,2023-07-20,Closed Won,23800.0,12,Legal,SMB,West,Rep B,108.0,0
+L0410,Paid Search,2024-10-31,2024-11-12,2024-12-01,,,Open,0.0,12,Accounting,Enterprise,Northeast,Rep A,,0
+L0411,Referral,2024-04-01,2024-04-15,2024-04-25,2024-05-14,2024-07-06,Closed Lost,0.0,36,Management Consulting,Mid-Market,Southeast,Rep D,,0
+L0412,Inbound Organic,2024-03-21,2024-04-08,2024-04-24,,,Open,0.0,12,Accounting,Enterprise,Northeast,Rep A,,0
+L0413,Referral,2023-03-22,,,,,Open,0.0,24,Legal,SMB,West,Rep E,,0
+L0414,Inbound Organic,2024-09-03,,,,,Open,0.0,12,Accounting,Mid-Market,Northeast,Rep A,,0
+L0415,Outbound Email,2023-01-31,,,,,Open,0.0,12,Accounting,SMB,Northeast,Rep B,,0
+L0416,Paid Search,2023-06-30,,,,,Open,0.0,24,Accounting,SMB,West,Rep E,,0
+L0417,LinkedIn Ads,2023-04-28,,,,,Open,0.0,24,Management Consulting,SMB,Midwest,Rep A,,0
+L0418,LinkedIn Ads,2024-06-14,2024-06-22,2024-07-01,2024-07-16,2024-08-21,Closed Lost,0.0,24,Management Consulting,Mid-Market,Northeast,Rep A,,0
+L0419,Referral,2023-06-03,2023-06-23,2023-07-05,2023-07-26,2023-08-29,Closed Lost,0.0,36,Accounting,SMB,Northeast,Rep D,,0
+L0420,Inbound Organic,2024-09-11,,,,,Open,0.0,12,Financial Advisory,Enterprise,Midwest,Rep A,,0
+L0421,Paid Search,2024-03-25,2024-04-07,,,,Open,0.0,12,Financial Advisory,SMB,Southeast,Rep E,,0
+L0422,LinkedIn Ads,2023-02-06,,,,,Open,0.0,12,Legal,SMB,Northeast,Rep C,,0
+L0423,LinkedIn Ads,2023-01-06,2023-01-27,,,,Open,0.0,24,Management Consulting,Mid-Market,Midwest,Rep E,,0
+L0424,Outbound Email,2023-02-20,2023-03-08,2023-03-21,2023-04-13,2023-05-30,Closed Won,9800.0,12,Legal,SMB,Northeast,Rep B,99.0,0
+L0425,Outbound Email,2024-02-15,2024-02-29,2024-03-09,2024-03-26,,Open,0.0,24,Accounting,Enterprise,Midwest,Rep A,,0
+L0426,Outbound Email,2024-06-29,2024-07-17,,,,Open,0.0,12,Legal,Mid-Market,Southeast,Rep E,,0
+L0427,Outbound Email,2023-06-29,,,,,Open,0.0,24,Accounting,SMB,Northeast,Rep D,,0
+L0428,Outbound Email,2024-08-01,2024-08-10,,,,Open,0.0,24,Financial Advisory,Mid-Market,Northeast,Rep E,,0
+L0429,Paid Search,2023-02-26,,,,,Open,0.0,36,Financial Advisory,Mid-Market,Northeast,Rep B,,0
+L0430,LinkedIn Ads,2024-06-29,,,,,Open,0.0,12,Management Consulting,Mid-Market,Northeast,Rep C,,0
+L0431,Inbound Organic,2024-09-22,2024-10-06,2024-10-17,2024-11-05,,Open,0.0,36,Legal,Mid-Market,Southeast,Rep C,,0
+L0432,Paid Search,2024-06-11,2024-06-26,,,,Open,0.0,12,Legal,Mid-Market,International,Rep C,,0
+L0433,Outbound Email,2024-04-24,2024-05-07,2024-05-27,2024-06-15,2024-07-13,Closed Lost,0.0,12,Financial Advisory,Mid-Market,West,Rep B,,0
+L0434,Outbound Email,2024-07-24,,,,,Open,0.0,12,Accounting,SMB,Southeast,Rep B,,0
+L0435,Outbound Email,2023-02-10,,,,,Open,0.0,12,Accounting,Mid-Market,Midwest,Rep D,,0
+L0436,Inbound Organic,2023-06-06,,,,,Open,0.0,24,Legal,Enterprise,Midwest,Rep A,,0
+L0437,Outbound Email,2023-04-16,2023-05-04,,,,Open,0.0,12,Legal,Mid-Market,West,Rep B,,0
+L0438,LinkedIn Ads,2023-12-05,,,,,Open,0.0,12,Legal,Mid-Market,Northeast,Rep B,,0
+L0439,Inbound Organic,2024-05-25,2024-06-10,,,,Open,0.0,24,Accounting,SMB,Southeast,Rep A,,0
+L0440,Inbound Organic,2024-03-06,2024-03-23,,,,Open,0.0,24,Management Consulting,Mid-Market,Southeast,Rep A,,0
+L0441,Outbound Email,2024-08-02,2024-08-20,,,,Open,0.0,24,Accounting,Enterprise,Northeast,Rep C,,0
+L0442,Outbound Email,2023-05-06,2023-05-14,,,,Open,0.0,24,Accounting,SMB,Southeast,Rep A,,0
+L0443,Outbound Email,2024-05-18,,,,,Open,0.0,12,Accounting,SMB,West,Rep B,,0
+L0444,Outbound Email,2023-05-31,2023-06-22,,,,Open,0.0,24,Legal,Mid-Market,International,Rep C,,0
+L0445,Outbound Email,2023-07-21,2023-08-12,2023-08-23,,,Open,0.0,12,Financial Advisory,SMB,Northeast,Rep E,,0
+L0446,LinkedIn Ads,2024-05-02,2024-05-11,,,,Open,0.0,12,Legal,Mid-Market,Southeast,Rep A,,0
+L0447,Inbound Organic,2024-10-21,2024-10-31,2024-11-22,,,Open,0.0,12,Management Consulting,SMB,Southeast,Rep C,,0
+L0448,LinkedIn Ads,2024-02-20,2024-03-12,,,,Open,0.0,24,Management Consulting,SMB,Midwest,Rep A,,0
+L0449,Paid Search,2023-02-23,,,,,Open,0.0,12,Legal,Mid-Market,Midwest,Rep C,,0
+L0450,Outbound Email,2024-02-24,2024-03-05,2024-03-22,,,Open,0.0,24,Management Consulting,Mid-Market,Northeast,Rep C,,0
+L0451,Paid Search,2023-02-12,2023-02-22,,,,Open,0.0,12,Management Consulting,Mid-Market,West,Rep D,,0
+L0452,Paid Search,2024-08-26,,,,,Open,0.0,12,Legal,Mid-Market,International,Rep C,,0
+L0453,Referral,2024-05-02,2024-05-08,2024-05-20,2024-06-01,2024-08-28,Closed Lost,0.0,12,Accounting,Mid-Market,Midwest,Rep E,,0
+L0454,Inbound Organic,2023-05-18,,,,,Open,0.0,12,Accounting,Mid-Market,West,Rep A,,0
+L0455,Outbound Email,2023-03-23,2023-04-11,,,,Open,0.0,12,Financial Advisory,Mid-Market,Midwest,Rep A,,0
+L0456,Outbound Email,2023-05-25,2023-06-03,,,,Open,0.0,24,Management Consulting,Mid-Market,Southeast,Rep A,,0
+L0457,Outbound Email,2024-10-21,2024-11-05,,,,Open,0.0,24,Financial Advisory,Mid-Market,Northeast,Rep B,,0
+L0458,LinkedIn Ads,2023-11-11,2023-11-20,2023-12-06,2024-01-01,2024-02-01,Closed Won,11900.0,12,Financial Advisory,SMB,Midwest,Rep A,82.0,0
+L0459,Inbound Organic,2024-06-18,2024-07-08,,,,Open,0.0,24,Accounting,SMB,Northeast,Rep A,,0
+L0460,Outbound Email,2024-03-11,,,,,Open,0.0,12,Management Consulting,Mid-Market,West,Rep B,,0
+L0461,Paid Search,2024-01-13,,,,,Open,0.0,12,Legal,Enterprise,Southeast,Rep E,,0
+L0462,LinkedIn Ads,2023-04-30,2023-05-08,,,,Open,0.0,12,Management Consulting,Mid-Market,Southeast,Rep E,,0
+L0463,Outbound Email,2024-10-02,,,,,Open,0.0,12,Accounting,SMB,Southeast,Rep A,,0
+L0464,Outbound Email,2023-08-11,2023-08-27,,,,Open,0.0,12,Accounting,Mid-Market,International,Rep E,,0
+L0465,Paid Search,2024-01-18,2024-02-04,2024-02-25,,,Open,0.0,24,Management Consulting,SMB,Northeast,Rep B,,0
+L0466,Paid Search,2024-04-25,2024-05-02,,,,Open,0.0,12,Management Consulting,Mid-Market,Northeast,Rep C,,0
+L0467,LinkedIn Ads,2024-03-20,2024-03-30,,,,Open,0.0,24,Management Consulting,Mid-Market,Northeast,Rep B,,0
+L0468,Outbound Email,2024-09-29,2024-10-17,,,,Open,0.0,12,Legal,Mid-Market,Midwest,Rep C,,0
+L0469,Paid Search,2023-05-02,2023-05-19,,,,Open,0.0,24,Legal,Mid-Market,International,Rep D,,0
+L0470,Outbound Email,2023-12-06,2023-12-19,,,,Open,0.0,24,Financial Advisory,SMB,Northeast,Rep D,,0
+L0471,Inbound Organic,2023-10-13,,,,,Open,0.0,12,Legal,SMB,International,Rep C,,0
+L0472,Outbound Email,2023-11-19,,,,,Open,0.0,12,Legal,Enterprise,Northeast,Rep D,,0
+L0473,Outbound Email,2023-04-12,2023-04-20,,,,Open,0.0,24,Legal,Mid-Market,Midwest,Rep D,,0
+L0474,LinkedIn Ads,2023-04-22,2023-05-06,2023-05-17,2023-06-06,2023-08-16,Closed Won,16000.0,36,Legal,Mid-Market,Northeast,Rep A,116.0,0
+L0475,LinkedIn Ads,2023-07-26,,,,,Open,0.0,36,Legal,SMB,Midwest,Rep B,,0
+L0476,LinkedIn Ads,2023-08-13,,,,,Open,0.0,12,Legal,SMB,Midwest,Rep A,,0
+L0477,LinkedIn Ads,2023-10-26,,,,,Open,0.0,24,Management Consulting,SMB,Midwest,Rep D,,0
+L0478,Inbound Organic,2024-02-19,2024-03-11,2024-04-02,,,Open,0.0,12,Financial Advisory,SMB,Northeast,Rep C,,0
+L0479,LinkedIn Ads,2024-03-10,,,,,Open,0.0,12,Financial Advisory,SMB,West,Rep D,,0
+L0480,LinkedIn Ads,2023-10-17,2023-11-05,2023-11-19,,,Open,0.0,24,Legal,Enterprise,International,Rep C,,0
+L0481,LinkedIn Ads,2023-10-16,2023-10-28,2023-11-11,2023-11-28,2024-02-23,Closed Lost,0.0,24,Legal,Mid-Market,Southeast,Rep B,,0
+L0482,Outbound Email,2023-06-16,,,,,Open,0.0,24,Management Consulting,SMB,Midwest,Rep A,,0
+L0483,LinkedIn Ads,2024-01-29,2024-02-17,2024-02-28,,,Open,0.0,24,Financial Advisory,SMB,West,Rep E,,0
+L0484,Outbound Email,2023-08-22,,,,,Open,0.0,12,Legal,SMB,Northeast,Rep B,,0
+L0485,Paid Search,2023-02-06,,,,,Open,0.0,24,Management Consulting,Mid-Market,West,Rep A,,0
+L0486,Outbound Email,2023-10-21,2023-10-30,2023-11-15,2023-12-07,2024-02-24,Closed Lost,0.0,12,Management Consulting,SMB,Southeast,Rep B,,0
+L0487,Inbound Organic,2023-11-19,2023-11-30,,,,Open,0.0,12,Management Consulting,Mid-Market,West,Rep E,,0
+L0488,LinkedIn Ads,2023-06-20,2023-07-04,2023-07-14,2023-08-01,2023-10-16,Closed Lost,0.0,12,Management Consulting,Mid-Market,Northeast,Rep B,,0
+L0489,Referral,2024-01-13,2024-01-24,,,,Open,0.0,36,Accounting,SMB,Southeast,Rep E,,0
+L0490,LinkedIn Ads,2024-01-06,,,,,Open,0.0,12,Legal,Mid-Market,Midwest,Rep C,,0
+L0491,Outbound Email,2024-04-26,,,,,Open,0.0,12,Management Consulting,Enterprise,Midwest,Rep E,,0
+L0492,Referral,2024-03-19,2024-03-30,2024-04-14,2024-05-09,2024-06-23,Closed Won,29300.0,24,Accounting,SMB,West,Rep D,96.0,0
+L0493,Paid Search,2024-03-23,,,,,Open,0.0,36,Financial Advisory,SMB,International,Rep A,,0
+L0494,Paid Search,2023-08-22,,,,,Open,0.0,36,Management Consulting,Enterprise,Northeast,Rep C,,0
+L0495,LinkedIn Ads,2024-06-21,,,,,Open,0.0,24,Accounting,Enterprise,Northeast,Rep C,,0
+L0496,Paid Search,2023-12-26,,,,,Open,0.0,12,Management Consulting,Mid-Market,Southeast,Rep B,,0
+L0497,Referral,2023-10-28,2023-11-03,2023-11-16,2023-12-04,2024-01-15,Closed Lost,0.0,24,Management Consulting,Mid-Market,Midwest,Rep C,,0
+L0498,Paid Search,2024-03-03,,,,,Open,0.0,24,Management Consulting,SMB,Midwest,Rep A,,0
+L0499,Outbound Email,2023-09-18,,,,,Open,0.0,36,Legal,Mid-Market,West,Rep D,,0
+L0500,Paid Search,2023-12-09,2023-12-31,2024-01-21,2024-02-10,2024-03-22,Closed Won,5500.0,24,Financial Advisory,SMB,West,Rep E,104.0,0
+L0501,Paid Search,2024-05-19,,,,,Open,0.0,12,Legal,SMB,Northeast,Rep A,,0
+L0502,Inbound Organic,2024-08-27,2024-09-09,2024-09-20,,,Open,0.0,12,Legal,Mid-Market,Southeast,Rep C,,0
+L0503,Outbound Email,2024-09-18,2024-09-28,,,,Open,0.0,24,Accounting,Enterprise,Midwest,Rep D,,0
+L0504,LinkedIn Ads,2023-12-04,2023-12-10,2023-12-20,,,Open,0.0,12,Management Consulting,Mid-Market,Midwest,Rep A,,0
+L0505,Paid Search,2023-12-12,2023-12-21,,,,Open,0.0,12,Management Consulting,SMB,Northeast,Rep B,,0
+L0506,LinkedIn Ads,2024-06-28,2024-07-14,,,,Open,0.0,12,Legal,SMB,Southeast,Rep B,,0
+L0507,Paid Search,2023-08-20,,,,,Open,0.0,24,Legal,Enterprise,Southeast,Rep A,,0
+L0508,LinkedIn Ads,2024-07-24,2024-08-13,,,,Open,0.0,36,Management Consulting,Enterprise,Northeast,Rep E,,0
+L0509,Outbound Email,2023-11-30,,,,,Open,0.0,24,Management Consulting,Mid-Market,West,Rep C,,0
+L0510,Paid Search,2023-04-10,2023-04-26,2023-05-11,2023-05-26,2023-06-27,Closed Lost,0.0,36,Accounting,Mid-Market,Southeast,Rep D,,0
+L0511,Outbound Email,2023-03-09,,,,,Open,0.0,24,Financial Advisory,SMB,Midwest,Rep C,,0
+L0512,Outbound Email,2024-07-27,2024-08-11,,,,Open,0.0,24,Management Consulting,SMB,Midwest,Rep E,,0
+L0513,Paid Search,2023-02-24,2023-03-04,,,,Open,0.0,12,Financial Advisory,SMB,West,Rep E,,0
+L0514,Paid Search,2023-07-27,2023-08-15,2023-08-29,,,Open,0.0,24,Financial Advisory,SMB,Northeast,Rep D,,0
+L0515,Referral,2023-09-03,2023-09-14,,,,Open,0.0,12,Financial Advisory,SMB,Northeast,Rep B,,0
+L0516,Outbound Email,2023-05-18,,,,,Open,0.0,12,Management Consulting,Mid-Market,Southeast,Rep C,,0
+L0517,Outbound Email,2023-08-20,2023-08-26,2023-09-07,,,Open,0.0,12,Management Consulting,SMB,Southeast,Rep E,,0
+L0518,Inbound Organic,2024-05-23,,,,,Open,0.0,24,Accounting,SMB,Southeast,Rep C,,0
+L0519,Outbound Email,2023-01-16,,,,,Open,0.0,24,Legal,Mid-Market,West,Rep C,,0
+L0520,Outbound Email,2024-07-17,2024-07-23,,,,Open,0.0,36,Management Consulting,SMB,Northeast,Rep A,,0
+L0521,Outbound Email,2024-08-06,2024-08-24,,,,Open,0.0,36,Legal,SMB,Northeast,Rep E,,0
+L0522,LinkedIn Ads,2023-09-25,2023-10-09,2023-10-29,,,Open,0.0,36,Financial Advisory,Mid-Market,Southeast,Rep D,,0
+L0523,Referral,2023-05-05,2023-05-20,2023-06-11,2023-07-05,2023-08-18,Closed Won,23600.0,12,Accounting,SMB,West,Rep B,105.0,0
+L0524,Paid Search,2024-02-10,,,,,Open,0.0,36,Legal,Mid-Market,West,Rep C,,0
+L0525,Paid Search,2023-04-12,,,,,Open,0.0,24,Legal,Enterprise,West,Rep C,,0
+L0526,Outbound Email,2023-09-21,,,,,Open,0.0,36,Legal,SMB,Midwest,Rep A,,0
+L0527,Outbound Email,2024-10-09,2024-10-17,2024-11-03,,,Open,0.0,12,Accounting,Enterprise,West,Rep E,,0
+L0528,LinkedIn Ads,2024-10-29,2024-11-15,,,,Open,0.0,12,Accounting,Enterprise,West,Rep E,,0
+L0529,Outbound Email,2024-06-11,,,,,Open,0.0,36,Financial Advisory,Mid-Market,Northeast,Rep E,,0
+L0530,Outbound Email,2023-08-18,2023-08-28,2023-09-10,,,Open,0.0,12,Legal,Mid-Market,Midwest,Rep B,,0
+L0531,Outbound Email,2024-04-16,,,,,Open,0.0,12,Accounting,Mid-Market,West,Rep B,,0
+L0532,Outbound Email,2024-04-29,,,,,Open,0.0,12,Accounting,Mid-Market,Southeast,Rep A,,0
+L0533,LinkedIn Ads,2023-10-04,,,,,Open,0.0,12,Legal,Mid-Market,Midwest,Rep D,,0
+L0534,Paid Search,2024-03-14,2024-03-29,2024-04-07,2024-04-23,2024-05-25,Closed Won,7600.0,12,Accounting,SMB,Midwest,Rep B,72.0,0
+L0535,Outbound Email,2023-01-12,2023-01-26,2023-02-16,,,Open,0.0,36,Management Consulting,Enterprise,Midwest,Rep E,,0
+L0536,LinkedIn Ads,2023-06-10,,,,,Open,0.0,36,Management Consulting,Mid-Market,Northeast,Rep E,,0
+L0537,Paid Search,2023-12-14,2024-01-04,2024-01-22,,,Open,0.0,36,Accounting,Mid-Market,West,Rep A,,0
+L0538,Paid Search,2023-05-12,2023-05-20,2023-05-31,,,Open,0.0,12,Management Consulting,SMB,West,Rep E,,0
+L0539,Paid Search,2023-05-13,,,,,Open,0.0,12,Accounting,SMB,Northeast,Rep A,,0
+L0540,LinkedIn Ads,2024-07-23,2024-08-13,,,,Open,0.0,12,Legal,Mid-Market,Southeast,Rep C,,0
+L0541,Referral,2024-10-26,2024-11-01,2024-11-17,2024-12-08,,Open,0.0,12,Financial Advisory,Mid-Market,Northeast,Rep C,,0
+L0542,Outbound Email,2023-12-29,,,,,Open,0.0,12,Legal,SMB,Northeast,Rep E,,0
+L0543,Outbound Email,2024-07-25,2024-08-15,2024-08-27,,,Open,0.0,24,Financial Advisory,SMB,International,Rep D,,0
+L0544,Outbound Email,2024-10-26,2024-11-09,2024-11-26,,,Open,0.0,36,Accounting,SMB,Midwest,Rep E,,0
+L0545,LinkedIn Ads,2023-04-27,2023-05-19,,,,Open,0.0,24,Legal,Mid-Market,Southeast,Rep C,,0
+L0546,Outbound Email,2023-11-06,2023-11-21,,,,Open,0.0,12,Legal,SMB,Northeast,Rep E,,0
+L0547,Outbound Email,2023-10-07,2023-10-15,,,,Open,0.0,12,Legal,Enterprise,International,Rep E,,0
+L0548,Paid Search,2023-03-15,,,,,Open,0.0,12,Financial Advisory,SMB,Northeast,Rep E,,0
+L0549,Outbound Email,2024-06-01,2024-06-22,,,,Open,0.0,12,Accounting,SMB,West,Rep C,,0
+L0550,Outbound Email,2023-10-29,2023-11-12,,,,Open,0.0,24,Financial Advisory,SMB,Southeast,Rep B,,0
+L0551,Outbound Email,2023-11-17,2023-11-26,,,,Open,0.0,12,Financial Advisory,Mid-Market,Northeast,Rep E,,0
+L0552,LinkedIn Ads,2023-05-03,,,,,Open,0.0,24,Legal,SMB,West,Rep D,,0
+L0553,Outbound Email,2023-05-23,,,,,Open,0.0,24,Legal,Mid-Market,Northeast,Rep E,,0
+L0554,Outbound Email,2024-09-09,2024-09-18,,,,Open,0.0,12,Legal,Enterprise,West,Rep C,,0
+L0555,Outbound Email,2023-02-14,2023-02-23,2023-03-14,,,Open,0.0,12,Accounting,SMB,Northeast,Rep E,,0
+L0556,Paid Search,2023-06-25,,,,,Open,0.0,12,Management Consulting,Mid-Market,West,Rep D,,0
+L0557,Inbound Organic,2023-08-04,2023-08-26,2023-09-10,,,Open,0.0,12,Legal,SMB,West,Rep D,,0
+L0558,LinkedIn Ads,2023-11-27,2023-12-04,,,,Open,0.0,24,Financial Advisory,SMB,West,Rep A,,0
+L0559,Paid Search,2024-01-27,2024-02-17,2024-03-05,2024-03-25,2024-04-23,Closed Lost,0.0,24,Management Consulting,SMB,Northeast,Rep C,,0
+L0560,Referral,2023-11-29,2023-12-21,2023-12-31,2024-01-21,2024-03-30,Closed Lost,0.0,36,Legal,SMB,West,Rep D,,0
+L0561,Inbound Organic,2023-03-18,2023-04-01,2023-04-17,2023-05-04,2023-07-10,Closed Lost,0.0,24,Management Consulting,Mid-Market,International,Rep D,,0
+L0562,Paid Search,2023-07-02,2023-07-14,,,,Open,0.0,12,Legal,Mid-Market,Northeast,Rep E,,0
+L0563,Referral,2024-07-28,2024-08-11,2024-08-29,2024-09-21,,Open,0.0,12,Financial Advisory,Mid-Market,Northeast,Rep B,,0
+L0564,Inbound Organic,2024-03-12,2024-03-19,2024-03-31,2024-04-16,2024-07-07,Closed Won,15900.0,12,Accounting,Mid-Market,West,Rep B,117.0,0
+L0565,Paid Search,2024-03-20,2024-03-31,,,,Open,0.0,12,Financial Advisory,Mid-Market,Northeast,Rep E,,0
+L0566,LinkedIn Ads,2024-04-04,2024-04-24,,,,Open,0.0,36,Management Consulting,SMB,West,Rep E,,0
+L0567,Outbound Email,2024-06-05,,,,,Open,0.0,12,Financial Advisory,SMB,West,Rep A,,0
+L0568,Outbound Email,2023-02-26,,,,,Open,0.0,12,Legal,SMB,Northeast,Rep B,,0
+L0569,LinkedIn Ads,2023-09-22,2023-10-03,,,,Open,0.0,12,Financial Advisory,Mid-Market,Midwest,Rep E,,0
+L0570,LinkedIn Ads,2023-12-21,2023-12-31,2024-01-18,2024-01-30,2024-10-07,Closed Won,56800.0,12,Legal,Enterprise,Midwest,Rep A,291.0,0
+L0571,LinkedIn Ads,2023-09-05,2023-09-18,,,,Open,0.0,36,Management Consulting,SMB,Southeast,Rep D,,0
+L0572,LinkedIn Ads,2024-07-29,,,,,Open,0.0,12,Accounting,Mid-Market,West,Rep A,,0
+L0573,LinkedIn Ads,2023-11-24,2023-12-04,2023-12-20,,,Open,0.0,12,Legal,Mid-Market,Northeast,Rep A,,0
+L0574,Referral,2024-06-09,2024-06-24,2024-07-09,,,Open,0.0,12,Legal,Mid-Market,Southeast,Rep D,,0
+L0575,Outbound Email,2024-08-03,2024-08-16,2024-08-28,,,Open,0.0,24,Legal,Mid-Market,West,Rep D,,0
+L0576,Outbound Email,2023-12-05,2023-12-24,,,,Open,0.0,24,Legal,Mid-Market,Northeast,Rep C,,0
+L0577,Paid Search,2024-09-11,,,,,Open,0.0,24,Management Consulting,Mid-Market,West,Rep E,,0
+L0578,Referral,2024-01-28,2024-02-11,,,,Open,0.0,12,Accounting,Enterprise,Northeast,Rep B,,0
+L0579,Inbound Organic,2024-08-02,2024-08-11,2024-08-23,,,Open,0.0,12,Management Consulting,SMB,Midwest,Rep C,,0
+L0580,Referral,2023-09-07,2023-09-20,2023-10-10,2023-11-06,2023-12-30,Closed Lost,0.0,36,Accounting,Enterprise,Northeast,Rep D,,0
+L0581,Referral,2023-12-02,2023-12-14,2023-12-24,,,Open,0.0,12,Management Consulting,SMB,West,Rep D,,0
+L0582,Outbound Email,2023-12-17,,,,,Open,0.0,12,Management Consulting,Mid-Market,West,Rep B,,0
+L0583,LinkedIn Ads,2023-04-02,2023-04-17,2023-04-29,2023-05-23,2023-07-27,Closed Lost,0.0,24,Legal,SMB,West,Rep D,,0
+L0584,Outbound Email,2023-10-10,2023-10-19,,,,Open,0.0,12,Management Consulting,SMB,International,Rep C,,0
+L0585,Paid Search,2024-09-15,2024-10-06,2024-10-26,2024-11-11,2024-12-15,Closed Lost,0.0,12,Financial Advisory,SMB,West,Rep C,,0
+L0586,Inbound Organic,2024-03-07,,,,,Open,0.0,24,Management Consulting,SMB,West,Rep E,,0
+L0587,Outbound Email,2023-05-21,,,,,Open,0.0,12,Legal,SMB,Midwest,Rep B,,0
+L0588,LinkedIn Ads,2023-09-06,2023-09-16,,,,Open,0.0,12,Legal,SMB,International,Rep D,,0
+L0589,Outbound Email,2023-05-30,,,,,Open,0.0,12,Management Consulting,SMB,Midwest,Rep E,,0
+L0590,Outbound Email,2023-01-26,,,,,Open,0.0,24,Accounting,SMB,International,Rep D,,0
+L0591,Outbound Email,2024-09-21,2024-10-03,,,,Open,0.0,12,Management Consulting,Mid-Market,Northeast,Rep E,,0
+L0592,Outbound Email,2023-11-06,,,,,Open,0.0,12,Legal,Enterprise,Midwest,Rep C,,0
+L0593,Inbound Organic,2023-08-15,,,,,Open,0.0,24,Management Consulting,Mid-Market,West,Rep B,,0
+L0594,LinkedIn Ads,2024-02-08,,,,,Open,0.0,24,Accounting,SMB,Northeast,Rep E,,0
+L0595,Referral,2023-01-08,2023-01-20,,,,Open,0.0,36,Accounting,SMB,Northeast,Rep D,,0
+L0596,Paid Search,2023-07-26,2023-08-14,,,,Open,0.0,12,Financial Advisory,Enterprise,International,Rep B,,0
+L0597,Outbound Email,2024-04-27,,,,,Open,0.0,12,Financial Advisory,SMB,Southeast,Rep B,,0
+L0598,Outbound Email,2024-03-09,2024-03-31,,,,Open,0.0,24,Financial Advisory,SMB,Northeast,Rep B,,0
+L0599,Paid Search,2024-10-22,2024-11-09,,,,Open,0.0,24,Financial Advisory,Enterprise,Southeast,Rep E,,0
+L0600,Outbound Email,2024-02-28,,,,,Open,0.0,12,Legal,Enterprise,Southeast,Rep A,,0
+L0601,Inbound Organic,2023-11-21,,,,,Open,0.0,24,Accounting,SMB,Midwest,Rep D,,0
+L0602,Outbound Email,2024-06-04,2024-06-24,,,,Open,0.0,12,Accounting,Mid-Market,International,Rep C,,0
+L0603,Paid Search,2024-09-07,2024-09-15,,,,Open,0.0,24,Legal,SMB,International,Rep A,,0
+L0604,Paid Search,2024-05-09,2024-05-17,2024-06-07,2024-06-28,2024-10-12,Closed Won,10700.0,24,Accounting,Mid-Market,Midwest,Rep D,156.0,1
+L0605,Outbound Email,2024-10-12,2024-11-02,2024-11-17,2024-12-09,,Open,0.0,12,Financial Advisory,SMB,West,Rep D,,0
+L0606,Outbound Email,2024-06-17,,,,,Open,0.0,36,Accounting,SMB,Southeast,Rep D,,0
+L0607,Inbound Organic,2024-08-14,,,,,Open,0.0,36,Accounting,Mid-Market,West,Rep C,,0
+L0608,Outbound Email,2023-04-08,2023-04-28,2023-05-15,2023-05-30,2023-07-09,Closed Lost,0.0,12,Accounting,SMB,Northeast,Rep B,,0
+L0609,LinkedIn Ads,2024-05-17,2024-05-29,,,,Open,0.0,12,Accounting,Mid-Market,Northeast,Rep A,,0
+L0610,LinkedIn Ads,2023-11-01,2023-11-07,2023-11-25,2023-12-12,2024-02-28,Closed Lost,0.0,24,Accounting,SMB,International,Rep A,,0
+L0611,Outbound Email,2023-12-28,2024-01-04,,,,Open,0.0,12,Management Consulting,Enterprise,West,Rep B,,0
+L0612,Paid Search,2024-03-24,,,,,Open,0.0,12,Legal,Mid-Market,Southeast,Rep D,,0
+L0613,Paid Search,2024-10-15,,,,,Open,0.0,12,Management Consulting,SMB,West,Rep A,,0
+L0614,Outbound Email,2024-10-23,2024-11-03,,,,Open,0.0,36,Financial Advisory,Mid-Market,Midwest,Rep E,,0
+L0615,Referral,2023-08-02,2023-08-14,2023-08-24,2023-09-18,2023-10-31,Closed Won,22400.0,12,Management Consulting,SMB,Southeast,Rep C,90.0,0
+L0616,Outbound Email,2024-05-17,,,,,Open,0.0,24,Management Consulting,SMB,Southeast,Rep B,,0
+L0617,Outbound Email,2024-05-28,2024-06-17,,,,Open,0.0,12,Legal,SMB,Northeast,Rep E,,0
+L0618,LinkedIn Ads,2023-09-10,2023-09-17,2023-10-08,,,Open,0.0,12,Accounting,Enterprise,Midwest,Rep A,,0
+L0619,Inbound Organic,2023-04-15,2023-05-02,2023-05-22,2023-06-10,2023-07-17,Closed Lost,0.0,36,Legal,Mid-Market,Southeast,Rep E,,0
+L0620,Outbound Email,2023-02-11,,,,,Open,0.0,12,Financial Advisory,Enterprise,Midwest,Rep B,,0
+L0621,Outbound Email,2024-06-14,,,,,Open,0.0,12,Management Consulting,Enterprise,Northeast,Rep B,,0
+L0622,LinkedIn Ads,2023-11-27,,,,,Open,0.0,12,Accounting,Enterprise,International,Rep C,,0
+L0623,Paid Search,2024-10-24,2024-11-01,2024-11-11,,,Open,0.0,24,Legal,SMB,Midwest,Rep E,,0
+L0624,Outbound Email,2023-11-14,2023-12-03,,,,Open,0.0,12,Financial Advisory,Enterprise,International,Rep B,,0
+L0625,Outbound Email,2024-10-20,2024-11-04,,,,Open,0.0,12,Management Consulting,Mid-Market,Northeast,Rep E,,0
+L0626,Paid Search,2023-10-17,,,,,Open,0.0,12,Legal,SMB,Midwest,Rep B,,0
+L0627,Outbound Email,2024-06-24,,,,,Open,0.0,12,Financial Advisory,Mid-Market,West,Rep B,,0
+L0628,Outbound Email,2023-03-18,2023-03-27,2023-04-06,2023-04-18,2023-06-01,Closed Lost,0.0,12,Management Consulting,SMB,Southeast,Rep D,,0
+L0629,Outbound Email,2023-12-29,,,,,Open,0.0,24,Management Consulting,SMB,Northeast,Rep D,,0
+L0630,LinkedIn Ads,2024-06-30,2024-07-18,2024-08-08,,,Open,0.0,12,Accounting,SMB,Northeast,Rep B,,0
+L0631,LinkedIn Ads,2024-09-20,,,,,Open,0.0,12,Accounting,SMB,Northeast,Rep A,,0
+L0632,Referral,2024-07-14,,,,,Open,0.0,24,Financial Advisory,SMB,Southeast,Rep B,,0
+L0633,Paid Search,2023-02-07,,,,,Open,0.0,24,Management Consulting,Enterprise,Southeast,Rep C,,0
+L0634,Paid Search,2023-09-26,,,,,Open,0.0,12,Legal,Mid-Market,Northeast,Rep A,,0
+L0635,Inbound Organic,2023-02-18,,,,,Open,0.0,12,Management Consulting,Mid-Market,Midwest,Rep A,,0
+L0636,LinkedIn Ads,2023-04-05,2023-04-21,2023-05-13,2023-05-30,2023-07-18,Closed Lost,0.0,12,Accounting,SMB,Northeast,Rep E,,0
+L0637,LinkedIn Ads,2024-04-08,2024-04-25,,,,Open,0.0,36,Management Consulting,SMB,Southeast,Rep A,,0
+L0638,Inbound Organic,2024-05-04,2024-05-12,,,,Open,0.0,12,Accounting,SMB,West,Rep C,,0
+L0639,Outbound Email,2024-06-12,2024-07-03,,,,Open,0.0,12,Management Consulting,Mid-Market,Northeast,Rep D,,0
+L0640,Paid Search,2024-08-13,2024-09-01,,,,Open,0.0,12,Legal,SMB,Northeast,Rep B,,0
+L0641,Paid Search,2024-05-21,,,,,Open,0.0,12,Accounting,Mid-Market,Northeast,Rep C,,0
+L0642,Outbound Email,2024-06-29,,,,,Open,0.0,12,Accounting,Mid-Market,Northeast,Rep A,,0
+L0643,LinkedIn Ads,2023-02-18,2023-02-24,,,,Open,0.0,12,Management Consulting,Mid-Market,Midwest,Rep D,,0
+L0644,Outbound Email,2023-06-26,,,,,Open,0.0,24,Accounting,Enterprise,Northeast,Rep D,,0
+L0645,Outbound Email,2024-02-29,2024-03-09,2024-03-26,,,Open,0.0,24,Accounting,SMB,Northeast,Rep E,,0
+L0646,LinkedIn Ads,2024-08-07,2024-08-25,2024-09-06,2024-09-29,,Open,0.0,24,Management Consulting,Enterprise,International,Rep E,,0
+L0647,Outbound Email,2023-01-05,,,,,Open,0.0,24,Legal,Mid-Market,International,Rep B,,0
+L0648,Paid Search,2023-12-09,2023-12-23,,,,Open,0.0,12,Legal,Mid-Market,Northeast,Rep A,,0
+L0649,Inbound Organic,2024-04-09,2024-04-22,2024-05-06,,,Open,0.0,36,Accounting,Mid-Market,Southeast,Rep B,,0
+L0650,Paid Search,2023-01-31,,,,,Open,0.0,24,Financial Advisory,Mid-Market,Midwest,Rep A,,0
+L0651,Outbound Email,2023-10-12,,,,,Open,0.0,24,Accounting,Enterprise,West,Rep C,,0
+L0652,Outbound Email,2024-09-03,,,,,Open,0.0,24,Accounting,SMB,West,Rep A,,0
+L0653,Outbound Email,2024-04-05,2024-04-13,,,,Open,0.0,12,Legal,Mid-Market,Northeast,Rep E,,0
+L0654,Outbound Email,2023-06-28,2023-07-07,,,,Open,0.0,12,Accounting,Mid-Market,Northeast,Rep D,,0
+L0655,Inbound Organic,2024-08-04,2024-08-12,2024-09-01,2024-09-19,2024-11-11,Closed Lost,0.0,12,Legal,SMB,Southeast,Rep B,,0
+L0656,LinkedIn Ads,2023-09-11,2023-10-01,,,,Open,0.0,12,Accounting,Enterprise,West,Rep E,,0
+L0657,Outbound Email,2024-08-04,2024-08-25,,,,Open,0.0,12,Accounting,SMB,International,Rep D,,0
+L0658,Referral,2023-08-09,,,,,Open,0.0,12,Legal,Mid-Market,Northeast,Rep C,,0
+L0659,Outbound Email,2024-01-31,2024-02-09,2024-02-22,2024-03-10,2024-06-05,Closed Lost,0.0,12,Financial Advisory,SMB,Midwest,Rep A,,0
+L0660,Outbound Email,2023-10-09,2023-10-26,,,,Open,0.0,36,Accounting,SMB,Northeast,Rep B,,0
+L0661,Outbound Email,2023-07-23,,,,,Open,0.0,24,Accounting,Mid-Market,West,Rep C,,0
+L0662,Paid Search,2024-08-28,2024-09-12,2024-09-24,2024-10-11,2024-11-21,Closed Won,7900.0,24,Financial Advisory,SMB,International,Rep D,85.0,0
+L0663,Paid Search,2023-05-28,,,,,Open,0.0,12,Financial Advisory,SMB,Southeast,Rep B,,0
+L0664,Outbound Email,2023-03-18,2023-03-29,,,,Open,0.0,24,Management Consulting,SMB,Northeast,Rep D,,0
+L0665,Inbound Organic,2023-09-07,2023-09-21,,,,Open,0.0,36,Accounting,SMB,Midwest,Rep B,,0
+L0666,Referral,2024-05-07,2024-05-29,2024-06-12,,,Open,0.0,24,Legal,Mid-Market,Southeast,Rep B,,0
+L0667,Referral,2024-07-03,2024-07-23,2024-08-09,2024-08-28,2024-11-04,Closed Lost,0.0,24,Accounting,Enterprise,West,Rep C,,0
+L0668,Outbound Email,2024-10-31,2024-11-09,,,,Open,0.0,12,Accounting,SMB,Southeast,Rep A,,0
+L0669,Outbound Email,2023-08-07,2023-08-20,,,,Open,0.0,12,Legal,Mid-Market,West,Rep C,,0
+L0670,Referral,2023-10-15,,,,,Open,0.0,24,Legal,SMB,Northeast,Rep B,,0
+L0671,Outbound Email,2023-04-24,,,,,Open,0.0,36,Legal,Mid-Market,Northeast,Rep B,,0
+L0672,Paid Search,2024-01-15,,,,,Open,0.0,12,Management Consulting,SMB,Southeast,Rep D,,0
+L0673,Paid Search,2024-10-30,2024-11-10,,,,Open,0.0,12,Accounting,SMB,Northeast,Rep B,,0
+L0674,Outbound Email,2024-04-26,,,,,Open,0.0,12,Legal,SMB,Southeast,Rep D,,0
+L0675,Paid Search,2024-02-05,2024-02-23,,,,Open,0.0,12,Management Consulting,Mid-Market,West,Rep D,,0
+L0676,Inbound Organic,2023-10-07,,,,,Open,0.0,36,Financial Advisory,Mid-Market,Northeast,Rep D,,0
+L0677,Paid Search,2024-09-14,2024-09-30,2024-10-14,,,Open,0.0,24,Legal,SMB,Northeast,Rep B,,0
+L0678,LinkedIn Ads,2023-12-01,,,,,Open,0.0,12,Legal,Mid-Market,Northeast,Rep E,,0
+L0679,Referral,2023-04-22,2023-05-11,,,,Open,0.0,12,Accounting,Mid-Market,Northeast,Rep B,,0
+L0680,LinkedIn Ads,2023-09-21,,,,,Open,0.0,12,Accounting,SMB,West,Rep B,,0
+L0681,Paid Search,2023-03-05,,,,,Open,0.0,12,Management Consulting,Mid-Market,International,Rep E,,0
+L0682,Referral,2023-06-06,2023-06-19,,,,Open,0.0,24,Accounting,Enterprise,Northeast,Rep B,,0
+L0683,Paid Search,2023-01-19,,,,,Open,0.0,24,Legal,SMB,West,Rep D,,0
+L0684,Outbound Email,2023-11-08,2023-11-30,,,,Open,0.0,24,Legal,Mid-Market,West,Rep A,,0
+L0685,Outbound Email,2024-03-09,2024-03-25,2024-04-15,2024-05-12,2024-06-30,Closed Lost,0.0,12,Accounting,SMB,International,Rep D,,0
+L0686,Outbound Email,2023-09-08,2023-09-18,2023-10-08,,,Open,0.0,24,Accounting,Mid-Market,Southeast,Rep E,,0
+L0687,LinkedIn Ads,2023-10-22,2023-10-31,,,,Open,0.0,24,Legal,SMB,Southeast,Rep D,,0
+L0688,LinkedIn Ads,2024-10-09,,,,,Open,0.0,12,Financial Advisory,Mid-Market,Southeast,Rep C,,0
+L0689,LinkedIn Ads,2024-05-29,,,,,Open,0.0,24,Management Consulting,SMB,West,Rep E,,0
+L0690,Outbound Email,2023-12-22,,,,,Open,0.0,24,Legal,Mid-Market,West,Rep B,,0
+L0691,Paid Search,2023-07-30,,,,,Open,0.0,24,Accounting,Enterprise,Midwest,Rep B,,0
+L0692,Inbound Organic,2024-09-03,2024-09-21,,,,Open,0.0,12,Management Consulting,SMB,Northeast,Rep A,,0
+L0693,Outbound Email,2023-06-26,,,,,Open,0.0,12,Accounting,Enterprise,West,Rep D,,0
+L0694,Paid Search,2023-08-28,2023-09-06,2023-09-27,2023-10-19,2023-12-22,Closed Lost,0.0,12,Legal,Enterprise,West,Rep D,,0
+L0695,Paid Search,2024-09-11,2024-09-24,,,,Open,0.0,12,Management Consulting,Enterprise,Southeast,Rep D,,0
+L0696,LinkedIn Ads,2023-12-17,2024-01-02,,,,Open,0.0,12,Legal,SMB,West,Rep D,,0
+L0697,Outbound Email,2024-05-23,2024-06-04,,,,Open,0.0,24,Accounting,Mid-Market,Southeast,Rep A,,0
+L0698,Paid Search,2024-02-01,,,,,Open,0.0,12,Accounting,SMB,Midwest,Rep D,,0
+L0699,Inbound Organic,2024-03-23,2024-04-04,,,,Open,0.0,12,Accounting,SMB,Midwest,Rep D,,0
+L0700,Paid Search,2023-08-10,,,,,Open,0.0,36,Legal,Enterprise,West,Rep B,,0
+L0701,Inbound Organic,2023-06-30,,,,,Open,0.0,24,Financial Advisory,Mid-Market,International,Rep C,,0
+L0702,Inbound Organic,2023-08-26,,,,,Open,0.0,12,Accounting,Mid-Market,Southeast,Rep E,,0
+L0703,Outbound Email,2023-05-07,2023-05-16,2023-05-27,,,Open,0.0,24,Legal,SMB,Southeast,Rep C,,0
+L0704,Paid Search,2024-08-19,2024-09-09,,,,Open,0.0,12,Management Consulting,Mid-Market,Southeast,Rep D,,0
+L0705,LinkedIn Ads,2023-07-29,,,,,Open,0.0,12,Accounting,Mid-Market,Northeast,Rep C,,0
+L0706,Inbound Organic,2024-01-01,2024-01-19,2024-02-03,,,Open,0.0,24,Accounting,SMB,Southeast,Rep D,,0
+L0707,Outbound Email,2024-06-23,2024-07-13,2024-07-30,,,Open,0.0,12,Legal,Enterprise,Northeast,Rep D,,0
+L0708,LinkedIn Ads,2024-06-18,2024-07-04,,,,Open,0.0,12,Management Consulting,SMB,Southeast,Rep D,,0
+L0709,Referral,2023-11-01,2023-11-08,2023-11-24,2023-12-06,2024-01-02,Closed Won,12100.0,12,Legal,SMB,Northeast,Rep D,62.0,0
+L0710,Outbound Email,2023-11-20,,,,,Open,0.0,24,Management Consulting,Mid-Market,Southeast,Rep E,,0
+L0711,Paid Search,2024-10-29,2024-11-06,,,,Open,0.0,12,Financial Advisory,Enterprise,West,Rep B,,0
+L0712,Outbound Email,2024-04-07,2024-04-21,,,,Open,0.0,24,Management Consulting,SMB,Northeast,Rep E,,0
+L0713,Inbound Organic,2024-07-08,2024-07-17,,,,Open,0.0,12,Financial Advisory,SMB,Midwest,Rep D,,0
+L0714,Referral,2024-09-07,2024-09-17,2024-10-08,2024-10-24,2024-12-18,Closed Lost,0.0,24,Management Consulting,SMB,International,Rep C,,0
+L0715,Outbound Email,2024-06-21,,,,,Open,0.0,12,Financial Advisory,Enterprise,Midwest,Rep B,,0
+L0716,Paid Search,2023-05-26,,,,,Open,0.0,12,Financial Advisory,SMB,Northeast,Rep C,,0
+L0717,Outbound Email,2024-01-02,2024-01-08,2024-01-21,,,Open,0.0,24,Management Consulting,Mid-Market,Southeast,Rep D,,0
+L0718,Paid Search,2023-03-31,,,,,Open,0.0,24,Management Consulting,Enterprise,Midwest,Rep B,,0
+L0719,Paid Search,2024-03-23,2024-04-03,,,,Open,0.0,12,Financial Advisory,SMB,Midwest,Rep B,,0
+L0720,Referral,2024-10-07,2024-10-25,2024-11-04,2024-11-30,,Open,0.0,12,Legal,Mid-Market,Northeast,Rep E,,0
+L0721,Outbound Email,2023-12-09,,,,,Open,0.0,12,Management Consulting,Mid-Market,Southeast,Rep C,,0
+L0722,Outbound Email,2023-10-29,,,,,Open,0.0,12,Legal,Mid-Market,Midwest,Rep D,,0
+L0723,Paid Search,2023-02-06,2023-02-23,,,,Open,0.0,24,Financial Advisory,SMB,Northeast,Rep A,,0
+L0724,LinkedIn Ads,2024-10-10,2024-10-16,,,,Open,0.0,12,Legal,SMB,Midwest,Rep A,,0
+L0725,LinkedIn Ads,2023-04-01,2023-04-20,,,,Open,0.0,24,Management Consulting,SMB,Northeast,Rep E,,0
+L0726,Outbound Email,2023-02-11,2023-02-28,,,,Open,0.0,12,Management Consulting,Mid-Market,Southeast,Rep A,,0
+L0727,Outbound Email,2023-07-04,,,,,Open,0.0,12,Financial Advisory,Mid-Market,West,Rep D,,0
+L0728,Referral,2023-03-04,2023-03-24,2023-04-15,2023-05-10,2023-06-07,Closed Won,11100.0,12,Accounting,SMB,Northeast,Rep E,95.0,1
+L0729,Outbound Email,2023-11-09,,,,,Open,0.0,12,Management Consulting,SMB,Midwest,Rep C,,0
+L0730,Outbound Email,2023-12-10,,,,,Open,0.0,12,Management Consulting,Enterprise,Southeast,Rep E,,0
+L0731,Inbound Organic,2023-08-19,2023-09-04,,,,Open,0.0,36,Financial Advisory,SMB,Southeast,Rep C,,0
+L0732,Outbound Email,2023-02-20,,,,,Open,0.0,12,Financial Advisory,SMB,International,Rep E,,0
+L0733,Paid Search,2023-04-07,,,,,Open,0.0,24,Legal,Mid-Market,Southeast,Rep B,,0
+L0734,Outbound Email,2023-10-02,2023-10-14,2023-11-05,2023-11-24,2023-12-22,Closed Won,5700.0,12,Legal,SMB,Northeast,Rep C,81.0,0
+L0735,Referral,2023-03-01,2023-03-14,2023-03-28,2023-04-24,2023-06-05,Closed Won,14800.0,12,Accounting,SMB,International,Rep B,96.0,0
+L0736,Paid Search,2024-04-24,,,,,Open,0.0,12,Financial Advisory,SMB,West,Rep D,,0
+L0737,Referral,2023-06-09,2023-06-15,2023-07-02,2023-07-24,2023-08-20,Closed Won,23800.0,12,Accounting,SMB,West,Rep A,72.0,0
+L0738,Outbound Email,2023-08-12,,,,,Open,0.0,24,Management Consulting,Mid-Market,Northeast,Rep E,,0
+L0739,LinkedIn Ads,2023-10-08,,,,,Open,0.0,24,Management Consulting,Mid-Market,Northeast,Rep A,,0
+L0740,Paid Search,2023-10-20,2023-11-11,2023-11-24,,,Open,0.0,24,Legal,Mid-Market,Midwest,Rep B,,0
+L0741,Outbound Email,2023-01-02,,,,,Open,0.0,24,Accounting,SMB,Northeast,Rep C,,0
+L0742,Outbound Email,2023-04-07,,,,,Open,0.0,12,Accounting,Mid-Market,Northeast,Rep A,,0
+L0743,Outbound Email,2024-08-11,2024-08-31,,,,Open,0.0,12,Financial Advisory,SMB,West,Rep C,,0
+L0744,Inbound Organic,2023-01-02,2023-01-11,,,,Open,0.0,24,Legal,Mid-Market,Southeast,Rep E,,0
+L0745,Paid Search,2023-12-06,2023-12-14,2023-12-23,2024-01-09,2024-03-19,Closed Lost,0.0,12,Accounting,SMB,Northeast,Rep E,,0
+L0746,Paid Search,2023-11-27,,,,,Open,0.0,12,Management Consulting,Mid-Market,Northeast,Rep A,,0
+L0747,Paid Search,2023-09-02,2023-09-12,2023-09-27,2023-10-12,2024-01-05,Closed Lost,0.0,36,Accounting,SMB,Southeast,Rep C,,0
+L0748,LinkedIn Ads,2023-10-28,2023-11-03,2023-11-14,,,Open,0.0,36,Financial Advisory,SMB,Midwest,Rep C,,0
+L0749,LinkedIn Ads,2024-06-16,2024-07-01,,,,Open,0.0,24,Legal,SMB,West,Rep A,,0
+L0750,LinkedIn Ads,2024-07-27,,,,,Open,0.0,12,Accounting,SMB,Northeast,Rep D,,0
+L0751,Paid Search,2023-07-13,,,,,Open,0.0,24,Accounting,SMB,Northeast,Rep C,,0
+L0752,Outbound Email,2023-08-26,,,,,Open,0.0,12,Legal,Mid-Market,Midwest,Rep D,,0
+L0753,Referral,2023-07-01,2023-07-21,2023-08-04,,,Open,0.0,12,Legal,Mid-Market,Southeast,Rep B,,0
+L0754,Paid Search,2023-11-22,2023-11-29,,,,Open,0.0,12,Management Consulting,SMB,Midwest,Rep B,,0
+L0755,Outbound Email,2024-04-13,2024-04-28,,,,Open,0.0,36,Legal,Enterprise,International,Rep D,,0
+L0756,LinkedIn Ads,2023-06-22,2023-07-02,2023-07-15,,,Open,0.0,36,Legal,Mid-Market,Midwest,Rep D,,0
+L0757,Outbound Email,2023-09-01,,,,,Open,0.0,24,Accounting,Enterprise,Southeast,Rep A,,0
+L0758,Inbound Organic,2024-09-23,,,,,Open,0.0,12,Accounting,Mid-Market,International,Rep B,,0
+L0759,Inbound Organic,2023-02-18,2023-03-11,2023-04-02,2023-04-17,2023-08-10,Closed Won,19200.0,12,Financial Advisory,Mid-Market,Northeast,Rep C,173.0,0
+L0760,Inbound Organic,2023-11-12,2023-11-28,,,,Open,0.0,12,Accounting,Mid-Market,International,Rep E,,0
+L0761,Outbound Email,2024-05-03,2024-05-09,,,,Open,0.0,36,Financial Advisory,Mid-Market,Midwest,Rep B,,0
+L0762,Outbound Email,2023-05-03,,,,,Open,0.0,12,Legal,Enterprise,Midwest,Rep B,,0
+L0763,Outbound Email,2023-02-17,,,,,Open,0.0,12,Accounting,SMB,International,Rep E,,0
+L0764,Outbound Email,2023-04-25,2023-05-01,,,,Open,0.0,24,Accounting,SMB,Midwest,Rep D,,0
+L0765,Outbound Email,2024-09-16,2024-09-22,,,,Open,0.0,12,Accounting,SMB,Southeast,Rep E,,0
+L0766,Outbound Email,2023-01-10,,,,,Open,0.0,24,Management Consulting,Enterprise,Northeast,Rep D,,0
+L0767,Inbound Organic,2023-05-28,2023-06-16,,,,Open,0.0,12,Legal,SMB,Midwest,Rep E,,0
+L0768,Outbound Email,2023-02-02,,,,,Open,0.0,24,Legal,Mid-Market,Midwest,Rep A,,0
+L0769,Outbound Email,2023-04-06,2023-04-24,2023-05-14,2023-05-27,2023-06-25,Closed Lost,0.0,12,Management Consulting,Mid-Market,Northeast,Rep B,,0
+L0770,Referral,2024-02-28,2024-03-07,2024-03-24,2024-04-04,2024-10-10,Closed Won,91300.0,12,Management Consulting,Enterprise,West,Rep B,225.0,0
+L0771,LinkedIn Ads,2023-06-30,,,,,Open,0.0,12,Financial Advisory,SMB,Midwest,Rep A,,0
+L0772,Paid Search,2024-01-09,2024-01-26,2024-02-17,2024-03-03,2024-04-14,Closed Lost,0.0,12,Financial Advisory,Mid-Market,Southeast,Rep D,,0
+L0773,Paid Search,2024-01-31,2024-02-06,,,,Open,0.0,24,Management Consulting,Enterprise,Northeast,Rep D,,0
+L0774,Referral,2024-08-01,2024-08-18,2024-09-08,2024-09-19,2024-10-31,Closed Won,36700.0,12,Management Consulting,SMB,Southeast,Rep A,91.0,0
+L0775,Paid Search,2023-01-05,2023-01-19,,,,Open,0.0,12,Management Consulting,Mid-Market,Northeast,Rep A,,0
+L0776,LinkedIn Ads,2024-08-04,2024-08-25,2024-09-16,2024-10-12,2024-12-08,Closed Lost,0.0,24,Legal,SMB,Northeast,Rep A,,0
+L0777,Paid Search,2024-02-27,,,,,Open,0.0,12,Management Consulting,Mid-Market,Southeast,Rep C,,0
+L0778,LinkedIn Ads,2023-05-11,2023-05-23,,,,Open,0.0,24,Accounting,Mid-Market,Northeast,Rep C,,0
+L0779,Outbound Email,2024-06-11,,,,,Open,0.0,24,Management Consulting,SMB,Northeast,Rep B,,0
+L0780,LinkedIn Ads,2024-08-06,,,,,Open,0.0,12,Financial Advisory,SMB,Midwest,Rep E,,0
+L0781,Outbound Email,2023-07-09,2023-07-22,2023-08-13,,,Open,0.0,24,Accounting,SMB,Southeast,Rep B,,0
+L0782,Paid Search,2024-09-16,,,,,Open,0.0,12,Financial Advisory,SMB,International,Rep C,,0
+L0783,Outbound Email,2023-11-09,,,,,Open,0.0,12,Financial Advisory,Mid-Market,International,Rep C,,0
+L0784,Outbound Email,2024-02-12,2024-02-22,2024-03-12,,,Open,0.0,12,Accounting,SMB,Midwest,Rep B,,0
+L0785,Outbound Email,2024-10-23,2024-11-08,2024-11-17,2024-12-06,,Open,0.0,24,Legal,SMB,International,Rep E,,0
+L0786,Referral,2023-09-19,2023-10-07,2023-10-22,2023-11-08,2024-01-19,Closed Won,36000.0,24,Financial Advisory,Mid-Market,West,Rep E,122.0,0
+L0787,Outbound Email,2024-07-07,,,,,Open,0.0,24,Financial Advisory,Mid-Market,Southeast,Rep A,,0
+L0788,Paid Search,2023-08-23,2023-09-02,,,,Open,0.0,36,Accounting,Mid-Market,West,Rep C,,0
+L0789,Referral,2024-06-28,2024-07-18,2024-08-03,2024-08-19,2024-10-16,Closed Lost,0.0,12,Legal,Enterprise,Northeast,Rep A,,0
+L0790,Outbound Email,2024-02-10,,,,,Open,0.0,36,Management Consulting,SMB,West,Rep C,,0
+L0791,Paid Search,2023-06-15,,,,,Open,0.0,24,Accounting,Mid-Market,Midwest,Rep D,,0
+L0792,Outbound Email,2023-10-18,2023-11-04,,,,Open,0.0,36,Legal,SMB,Northeast,Rep C,,0
+L0793,Outbound Email,2023-08-23,2023-09-13,2023-09-28,2023-10-14,2024-01-07,Closed Won,8400.0,36,Accounting,Mid-Market,Northeast,Rep B,137.0,0
+L0794,Paid Search,2023-03-13,2023-03-31,2023-04-10,2023-04-21,2023-07-04,Closed Lost,0.0,36,Accounting,Enterprise,International,Rep B,,0
+L0795,Inbound Organic,2023-01-31,2023-02-08,2023-02-24,2023-03-20,2023-04-30,Closed Lost,0.0,12,Legal,Mid-Market,Southeast,Rep B,,0
+L0796,Outbound Email,2023-09-10,2023-09-22,2023-10-14,,,Open,0.0,24,Management Consulting,Mid-Market,Northeast,Rep B,,0
+L0797,LinkedIn Ads,2023-01-20,2023-01-26,2023-02-14,2023-02-27,2023-05-24,Closed Won,9400.0,24,Management Consulting,Mid-Market,Northeast,Rep B,124.0,1
+L0798,Outbound Email,2023-05-13,,,,,Open,0.0,24,Management Consulting,SMB,Midwest,Rep D,,0
+L0799,LinkedIn Ads,2024-05-12,2024-05-20,2024-06-03,,,Open,0.0,12,Legal,Mid-Market,West,Rep A,,0
+L0800,Paid Search,2024-05-01,2024-05-15,,,,Open,0.0,36,Accounting,Mid-Market,West,Rep A,,0
+L0801,Paid Search,2024-05-21,2024-06-08,,,,Open,0.0,12,Accounting,Enterprise,Southeast,Rep C,,0
+L0802,Paid Search,2023-08-22,2023-09-04,,,,Open,0.0,12,Accounting,SMB,Northeast,Rep D,,0
+L0803,Outbound Email,2024-08-30,,,,,Open,0.0,24,Legal,SMB,Northeast,Rep B,,0
+L0804,Paid Search,2024-02-03,,,,,Open,0.0,12,Accounting,Mid-Market,Midwest,Rep B,,0
+L0805,Paid Search,2023-04-17,2023-05-07,2023-05-22,,,Open,0.0,24,Accounting,SMB,West,Rep D,,0
+L0806,Paid Search,2023-04-29,,,,,Open,0.0,12,Accounting,SMB,West,Rep B,,0
+L0807,Outbound Email,2024-04-20,2024-05-01,,,,Open,0.0,24,Management Consulting,SMB,Southeast,Rep D,,0
+L0808,LinkedIn Ads,2023-05-18,2023-05-29,2023-06-18,,,Open,0.0,24,Management Consulting,Mid-Market,Midwest,Rep A,,0
+L0809,LinkedIn Ads,2023-12-06,2023-12-23,,,,Open,0.0,12,Financial Advisory,SMB,Southeast,Rep A,,0
+L0810,Outbound Email,2024-10-27,2024-11-04,2024-11-23,2024-12-11,,Open,0.0,24,Management Consulting,SMB,Midwest,Rep C,,0
+L0811,Outbound Email,2023-01-05,,,,,Open,0.0,12,Legal,SMB,Midwest,Rep B,,0
+L0812,LinkedIn Ads,2023-01-18,2023-01-25,,,,Open,0.0,24,Accounting,Enterprise,West,Rep D,,0
+L0813,Paid Search,2024-10-28,2024-11-19,,,,Open,0.0,36,Legal,Mid-Market,Midwest,Rep C,,0
+L0814,Outbound Email,2024-01-25,,,,,Open,0.0,12,Accounting,SMB,International,Rep B,,0
+L0815,Referral,2023-04-17,2023-04-23,2023-05-15,2023-05-27,2023-07-28,Closed Lost,0.0,24,Legal,SMB,Southeast,Rep A,,0
+L0816,LinkedIn Ads,2024-09-04,2024-09-11,2024-09-26,,,Open,0.0,24,Legal,Mid-Market,Northeast,Rep A,,0
+L0817,Paid Search,2024-08-23,,,,,Open,0.0,24,Legal,SMB,Northeast,Rep D,,0
+L0818,LinkedIn Ads,2023-12-20,2024-01-09,2024-01-26,2024-02-15,2024-06-08,Closed Won,12700.0,24,Accounting,Mid-Market,Midwest,Rep B,171.0,0
+L0819,LinkedIn Ads,2024-02-29,2024-03-21,2024-04-07,2024-04-30,2024-06-06,Closed Won,11200.0,12,Management Consulting,SMB,Midwest,Rep C,98.0,0
+L0820,Paid Search,2023-07-22,,,,,Open,0.0,24,Financial Advisory,Enterprise,Midwest,Rep E,,0
+L0821,Inbound Organic,2023-02-19,,,,,Open,0.0,12,Management Consulting,SMB,West,Rep E,,0
+L0822,LinkedIn Ads,2024-02-04,,,,,Open,0.0,12,Management Consulting,Mid-Market,Northeast,Rep B,,0
+L0823,LinkedIn Ads,2023-08-06,,,,,Open,0.0,36,Legal,SMB,West,Rep A,,0
+L0824,Paid Search,2024-03-31,,,,,Open,0.0,12,Accounting,Enterprise,West,Rep D,,0
+L0825,Paid Search,2024-07-23,2024-08-01,2024-08-21,,,Open,0.0,24,Management Consulting,Enterprise,Southeast,Rep D,,0
+L0826,Outbound Email,2023-01-19,,,,,Open,0.0,12,Legal,Mid-Market,Southeast,Rep B,,0
+L0827,LinkedIn Ads,2024-02-05,2024-02-26,2024-03-17,,,Open,0.0,24,Accounting,SMB,Northeast,Rep C,,0
+L0828,LinkedIn Ads,2023-06-24,,,,,Open,0.0,24,Legal,SMB,Southeast,Rep A,,0
+L0829,Inbound Organic,2024-08-19,,,,,Open,0.0,12,Financial Advisory,Mid-Market,West,Rep D,,0
+L0830,LinkedIn Ads,2023-07-09,2023-07-30,2023-08-21,2023-09-04,2023-12-02,Closed Lost,0.0,12,Management Consulting,Mid-Market,International,Rep D,,0
+L0831,LinkedIn Ads,2024-02-19,,,,,Open,0.0,12,Legal,SMB,Midwest,Rep B,,0
+L0832,Inbound Organic,2023-12-28,,,,,Open,0.0,36,Management Consulting,SMB,Southeast,Rep C,,0
+L0833,LinkedIn Ads,2023-10-09,2023-10-25,2023-11-15,,,Open,0.0,24,Legal,SMB,West,Rep B,,0
+L0834,Outbound Email,2024-04-09,,,,,Open,0.0,12,Legal,Mid-Market,West,Rep A,,0
+L0835,Outbound Email,2024-05-12,,,,,Open,0.0,24,Accounting,Mid-Market,Southeast,Rep A,,0
+L0836,Outbound Email,2024-01-07,2024-01-23,,,,Open,0.0,12,Legal,Mid-Market,West,Rep E,,0
+L0837,Outbound Email,2024-06-02,,,,,Open,0.0,12,Management Consulting,Mid-Market,Northeast,Rep C,,0
+L0838,LinkedIn Ads,2024-10-23,,,,,Open,0.0,12,Accounting,SMB,Northeast,Rep A,,0
+L0839,Paid Search,2023-10-21,,,,,Open,0.0,12,Management Consulting,SMB,Northeast,Rep A,,0
+L0840,Paid Search,2023-12-09,2023-12-17,2024-01-02,2024-01-25,2024-03-04,Closed Won,11400.0,24,Accounting,SMB,Northeast,Rep B,86.0,0
+L0841,Outbound Email,2023-01-13,,,,,Open,0.0,36,Management Consulting,Mid-Market,West,Rep E,,0
+L0842,LinkedIn Ads,2024-06-26,,,,,Open,0.0,36,Management Consulting,SMB,Southeast,Rep B,,0
+L0843,Outbound Email,2023-12-12,,,,,Open,0.0,36,Management Consulting,SMB,Northeast,Rep E,,0
+L0844,Inbound Organic,2023-10-15,,,,,Open,0.0,12,Management Consulting,SMB,Southeast,Rep C,,0
+L0845,Outbound Email,2023-03-25,2023-04-02,,,,Open,0.0,12,Financial Advisory,SMB,Southeast,Rep D,,0
+L0846,Paid Search,2024-08-30,,,,,Open,0.0,24,Legal,Mid-Market,Southeast,Rep D,,0
+L0847,Outbound Email,2023-10-08,2023-10-16,2023-10-29,,,Open,0.0,36,Management Consulting,SMB,Northeast,Rep A,,0
+L0848,Paid Search,2024-04-13,2024-05-05,2024-05-21,,,Open,0.0,24,Management Consulting,SMB,Midwest,Rep A,,0
+L0849,LinkedIn Ads,2023-05-03,2023-05-12,2023-05-22,2023-06-12,2023-08-21,Closed Won,13700.0,12,Accounting,Mid-Market,Northeast,Rep E,110.0,0
+L0850,Paid Search,2024-10-11,2024-11-01,2024-11-11,2024-11-27,,Open,0.0,24,Accounting,SMB,West,Rep E,,0
+L0851,Outbound Email,2023-05-22,,,,,Open,0.0,24,Legal,SMB,Northeast,Rep A,,0
+L0852,Inbound Organic,2023-06-04,2023-06-24,2023-07-07,2023-07-29,2023-08-24,Closed Won,9800.0,36,Accounting,SMB,West,Rep D,81.0,1
+L0853,LinkedIn Ads,2024-08-08,2024-08-25,,,,Open,0.0,24,Legal,Mid-Market,West,Rep E,,0
+L0854,Paid Search,2024-09-13,2024-10-01,2024-10-21,,,Open,0.0,12,Legal,SMB,Northeast,Rep E,,0
+L0855,Referral,2023-06-12,,,,,Open,0.0,12,Management Consulting,Mid-Market,Northeast,Rep B,,0
+L0856,Inbound Organic,2023-11-17,2023-11-29,2023-12-17,2023-12-28,2024-10-22,Closed Won,42800.0,12,Accounting,Enterprise,International,Rep E,340.0,0
+L0857,Outbound Email,2024-05-17,,,,,Open,0.0,12,Management Consulting,Mid-Market,Midwest,Rep D,,0
+L0858,Outbound Email,2024-08-22,2024-09-08,,,,Open,0.0,36,Legal,SMB,Midwest,Rep E,,0
+L0859,Outbound Email,2023-09-29,2023-10-13,,,,Open,0.0,24,Management Consulting,Mid-Market,Northeast,Rep A,,0
+L0860,Outbound Email,2023-12-11,2023-12-24,,,,Open,0.0,12,Accounting,SMB,Northeast,Rep D,,0
+L0861,LinkedIn Ads,2024-05-23,,,,,Open,0.0,12,Legal,SMB,Midwest,Rep A,,0
+L0862,Inbound Organic,2024-05-16,,,,,Open,0.0,24,Accounting,Mid-Market,International,Rep B,,0
+L0863,Inbound Organic,2024-06-18,2024-06-28,,,,Open,0.0,24,Management Consulting,SMB,Northeast,Rep A,,0
+L0864,LinkedIn Ads,2024-01-10,2024-01-18,2024-02-06,2024-02-23,2024-05-16,Closed Lost,0.0,12,Legal,SMB,West,Rep C,,0
+L0865,Paid Search,2023-04-02,,,,,Open,0.0,36,Financial Advisory,SMB,West,Rep E,,0
+L0866,Referral,2024-09-08,2024-09-21,2024-10-05,2024-10-19,2024-12-03,Closed Won,25200.0,12,Legal,SMB,Northeast,Rep D,86.0,0
+L0867,Inbound Organic,2024-08-13,,,,,Open,0.0,12,Legal,SMB,Southeast,Rep B,,0
+L0868,Outbound Email,2024-06-27,2024-07-14,,,,Open,0.0,12,Accounting,Mid-Market,Northeast,Rep C,,0
+L0869,LinkedIn Ads,2023-03-29,2023-04-11,,,,Open,0.0,24,Management Consulting,Enterprise,Southeast,Rep B,,0
+L0870,Referral,2023-06-07,,,,,Open,0.0,24,Legal,SMB,Midwest,Rep D,,0
+L0871,Outbound Email,2024-05-24,2024-06-06,,,,Open,0.0,36,Legal,Mid-Market,Southeast,Rep B,,0
+L0872,LinkedIn Ads,2023-01-25,2023-02-07,,,,Open,0.0,12,Accounting,SMB,Northeast,Rep A,,0
+L0873,Inbound Organic,2024-10-20,,,,,Open,0.0,36,Accounting,SMB,West,Rep C,,0
+L0874,Inbound Organic,2023-09-28,2023-10-11,,,,Open,0.0,24,Accounting,SMB,Midwest,Rep E,,0
+L0875,Inbound Organic,2024-05-08,2024-05-22,,,,Open,0.0,12,Financial Advisory,SMB,Midwest,Rep C,,0
+L0876,Paid Search,2024-08-28,,,,,Open,0.0,12,Legal,SMB,Midwest,Rep B,,0
+L0877,Outbound Email,2023-10-08,,,,,Open,0.0,12,Accounting,SMB,Northeast,Rep A,,0
+L0878,Outbound Email,2023-08-24,2023-09-14,2023-10-02,,,Open,0.0,36,Financial Advisory,SMB,West,Rep E,,0
+L0879,LinkedIn Ads,2024-02-17,2024-02-23,2024-03-03,2024-03-14,2024-05-29,Closed Lost,0.0,12,Accounting,Mid-Market,Southeast,Rep D,,0
+L0880,LinkedIn Ads,2024-01-22,2024-01-31,2024-02-14,2024-03-10,2024-04-08,Closed Won,10800.0,12,Legal,SMB,Southeast,Rep A,77.0,0
+L0881,LinkedIn Ads,2023-10-16,2023-10-23,,,,Open,0.0,24,Management Consulting,SMB,Northeast,Rep A,,0
+L0882,Paid Search,2024-02-11,,,,,Open,0.0,36,Financial Advisory,SMB,Midwest,Rep A,,0
+L0883,LinkedIn Ads,2024-09-26,,,,,Open,0.0,24,Management Consulting,Mid-Market,Midwest,Rep B,,0
+L0884,Paid Search,2023-11-16,2023-12-02,2023-12-21,,,Open,0.0,24,Legal,SMB,Southeast,Rep E,,0
+L0885,Outbound Email,2023-06-03,,,,,Open,0.0,12,Financial Advisory,Mid-Market,West,Rep A,,0
+L0886,Outbound Email,2023-09-28,,,,,Open,0.0,36,Accounting,SMB,West,Rep E,,0
+L0887,Outbound Email,2023-10-08,,,,,Open,0.0,12,Financial Advisory,SMB,Northeast,Rep A,,0
+L0888,Outbound Email,2023-04-20,,,,,Open,0.0,12,Financial Advisory,Enterprise,West,Rep D,,0
+L0889,Referral,2023-05-11,2023-05-20,2023-06-05,2023-06-21,2023-07-27,Closed Won,14900.0,36,Financial Advisory,SMB,Southeast,Rep B,77.0,0
+L0890,LinkedIn Ads,2024-04-14,2024-05-03,,,,Open,0.0,12,Accounting,SMB,International,Rep E,,0
+L0891,Outbound Email,2023-09-06,,,,,Open,0.0,12,Accounting,SMB,Northeast,Rep C,,0
+L0892,Paid Search,2024-10-07,,,,,Open,0.0,24,Management Consulting,Enterprise,Southeast,Rep B,,0
+L0893,LinkedIn Ads,2023-07-02,2023-07-24,,,,Open,0.0,12,Legal,Mid-Market,Southeast,Rep B,,0
+L0894,Outbound Email,2023-03-29,,,,,Open,0.0,12,Legal,Mid-Market,Northeast,Rep E,,0
+L0895,Outbound Email,2024-05-30,2024-06-05,,,,Open,0.0,24,Financial Advisory,Enterprise,West,Rep C,,0
+L0896,Outbound Email,2024-08-24,2024-09-01,,,,Open,0.0,24,Management Consulting,SMB,Midwest,Rep B,,0
+L0897,Paid Search,2023-07-26,,,,,Open,0.0,24,Legal,Enterprise,Northeast,Rep D,,0
+L0898,Outbound Email,2023-06-06,,,,,Open,0.0,12,Legal,SMB,Midwest,Rep C,,0
+L0899,Outbound Email,2023-05-26,,,,,Open,0.0,24,Accounting,Mid-Market,International,Rep D,,0
+L0900,Outbound Email,2023-12-13,2023-12-23,2024-01-12,2024-01-25,2024-02-22,Closed Won,4500.0,24,Accounting,SMB,West,Rep C,71.0,0
+L0901,LinkedIn Ads,2023-11-16,2023-11-29,2023-12-08,2023-12-27,2024-01-29,Closed Won,17800.0,12,Accounting,SMB,Midwest,Rep A,74.0,0
+L0902,Outbound Email,2023-07-13,,,,,Open,0.0,12,Management Consulting,Enterprise,Southeast,Rep A,,0
+L0903,Referral,2023-02-15,,,,,Open,0.0,12,Management Consulting,SMB,Northeast,Rep A,,0
+L0904,Outbound Email,2023-11-23,,,,,Open,0.0,24,Legal,Enterprise,West,Rep C,,0
+L0905,Paid Search,2024-10-09,2024-10-31,2024-11-22,2024-12-14,,Open,0.0,12,Legal,SMB,West,Rep C,,0
+L0906,LinkedIn Ads,2024-03-23,,,,,Open,0.0,24,Management Consulting,Mid-Market,Midwest,Rep D,,0
+L0907,LinkedIn Ads,2023-11-30,,,,,Open,0.0,36,Management Consulting,Enterprise,West,Rep E,,0
+L0908,Outbound Email,2023-04-06,2023-04-14,2023-05-06,2023-05-17,2023-06-23,Closed Lost,0.0,12,Financial Advisory,SMB,Northeast,Rep A,,0
+L0909,Paid Search,2023-07-08,2023-07-25,2023-08-05,,,Open,0.0,24,Legal,Enterprise,West,Rep E,,0
+L0910,Referral,2023-08-06,,,,,Open,0.0,12,Management Consulting,Mid-Market,Northeast,Rep E,,0
+L0911,Outbound Email,2024-06-06,2024-06-13,2024-06-30,,,Open,0.0,12,Legal,Mid-Market,Northeast,Rep D,,0
+L0912,Outbound Email,2024-08-21,,,,,Open,0.0,24,Legal,SMB,Midwest,Rep C,,0
+L0913,Inbound Organic,2024-09-06,,,,,Open,0.0,12,Financial Advisory,Mid-Market,Southeast,Rep A,,0
+L0914,LinkedIn Ads,2024-10-23,2024-10-29,,,,Open,0.0,36,Legal,Mid-Market,International,Rep A,,0
+L0915,Outbound Email,2024-10-22,2024-11-01,2024-11-18,2024-12-02,2024-12-30,Closed Won,6400.0,24,Legal,SMB,Southeast,Rep A,69.0,0
+L0916,Outbound Email,2024-10-06,,,,,Open,0.0,12,Legal,SMB,West,Rep D,,0
+L0917,Paid Search,2023-03-09,2023-03-27,2023-04-15,,,Open,0.0,12,Legal,SMB,West,Rep C,,0
+L0918,Paid Search,2023-04-25,2023-05-14,,,,Open,0.0,12,Legal,Enterprise,West,Rep A,,0
+L0919,LinkedIn Ads,2023-08-13,,,,,Open,0.0,36,Management Consulting,SMB,International,Rep A,,0
+L0920,Inbound Organic,2023-12-28,2024-01-07,2024-01-19,,,Open,0.0,24,Legal,Mid-Market,Southeast,Rep A,,0
+L0921,LinkedIn Ads,2023-03-27,2023-04-18,2023-05-07,2023-05-21,2023-12-24,Closed Won,51000.0,12,Accounting,Enterprise,Southeast,Rep D,272.0,0
+L0922,Outbound Email,2024-07-30,,,,,Open,0.0,24,Financial Advisory,SMB,Northeast,Rep D,,0
+L0923,LinkedIn Ads,2024-02-24,,,,,Open,0.0,24,Legal,SMB,Northeast,Rep D,,0
+L0924,Outbound Email,2023-12-23,,,,,Open,0.0,24,Financial Advisory,Mid-Market,West,Rep A,,0
+L0925,Outbound Email,2023-05-13,2023-05-27,,,,Open,0.0,12,Accounting,SMB,Midwest,Rep A,,0
+L0926,Outbound Email,2023-07-09,,,,,Open,0.0,12,Legal,Mid-Market,Southeast,Rep A,,0
+L0927,Outbound Email,2023-05-10,2023-05-30,,,,Open,0.0,12,Legal,Mid-Market,Northeast,Rep D,,0
+L0928,Paid Search,2024-08-03,,,,,Open,0.0,12,Management Consulting,Mid-Market,Midwest,Rep D,,0
+L0929,Outbound Email,2024-01-25,2024-02-07,,,,Open,0.0,12,Accounting,SMB,West,Rep B,,0
+L0930,LinkedIn Ads,2024-05-18,2024-05-24,,,,Open,0.0,12,Financial Advisory,Mid-Market,Southeast,Rep A,,0
+L0931,Paid Search,2023-08-07,,,,,Open,0.0,12,Legal,Mid-Market,West,Rep B,,0
+L0932,Paid Search,2023-09-25,,,,,Open,0.0,12,Management Consulting,SMB,Midwest,Rep E,,0
+L0933,Paid Search,2023-10-13,2023-10-24,2023-11-07,2023-12-04,2024-02-07,Closed Won,12600.0,12,Legal,Mid-Market,West,Rep A,117.0,0
+L0934,Paid Search,2024-06-03,,,,,Open,0.0,36,Accounting,Enterprise,Northeast,Rep D,,0
+L0935,Paid Search,2024-06-11,,,,,Open,0.0,24,Legal,Mid-Market,Midwest,Rep C,,0
+L0936,Outbound Email,2023-06-09,2023-06-29,,,,Open,0.0,12,Accounting,SMB,Northeast,Rep A,,0
+L0937,LinkedIn Ads,2024-09-30,2024-10-18,,,,Open,0.0,24,Legal,SMB,Southeast,Rep E,,0
+L0938,Paid Search,2023-04-13,2023-04-23,,,,Open,0.0,12,Management Consulting,SMB,West,Rep C,,0
+L0939,Outbound Email,2024-09-03,2024-09-22,,,,Open,0.0,36,Legal,SMB,Midwest,Rep D,,0
+L0940,Outbound Email,2023-03-30,,,,,Open,0.0,24,Accounting,SMB,Northeast,Rep A,,0
+L0941,Outbound Email,2023-07-16,2023-07-29,,,,Open,0.0,12,Accounting,Enterprise,West,Rep B,,0
+L0942,LinkedIn Ads,2024-07-30,2024-08-10,,,,Open,0.0,36,Accounting,SMB,Northeast,Rep D,,0
+L0943,LinkedIn Ads,2023-05-22,,,,,Open,0.0,24,Accounting,Mid-Market,Midwest,Rep D,,0
+L0944,Outbound Email,2023-10-18,2023-10-31,,,,Open,0.0,24,Management Consulting,SMB,International,Rep A,,0
+L0945,Referral,2023-11-07,2023-11-29,2023-12-13,2024-01-02,2024-04-02,Closed Lost,0.0,12,Accounting,SMB,Midwest,Rep D,,0
+L0946,Inbound Organic,2023-07-03,2023-07-09,,,,Open,0.0,12,Financial Advisory,SMB,West,Rep E,,0
+L0947,Outbound Email,2024-05-02,2024-05-17,,,,Open,0.0,24,Accounting,SMB,Midwest,Rep D,,0
+L0948,Inbound Organic,2024-08-03,,,,,Open,0.0,12,Accounting,Mid-Market,West,Rep B,,0
+L0949,Outbound Email,2024-08-19,2024-09-06,2024-09-27,,,Open,0.0,24,Financial Advisory,Enterprise,Midwest,Rep E,,0
+L0950,Inbound Organic,2023-09-06,2023-09-13,2023-10-02,2023-10-26,2024-06-18,Closed Won,44600.0,24,Accounting,Enterprise,West,Rep D,286.0,0
+L0951,Inbound Organic,2023-12-17,,,,,Open,0.0,12,Legal,SMB,Northeast,Rep A,,0
+L0952,Outbound Email,2023-07-05,2023-07-16,2023-07-27,2023-08-21,2023-11-04,Closed Won,9300.0,12,Financial Advisory,Mid-Market,West,Rep A,122.0,0
+L0953,Paid Search,2023-07-03,,,,,Open,0.0,12,Financial Advisory,SMB,Northeast,Rep E,,0
+L0954,Inbound Organic,2023-05-10,,,,,Open,0.0,12,Management Consulting,Enterprise,International,Rep B,,0
+L0955,Inbound Organic,2024-09-29,2024-10-15,2024-11-01,2024-11-18,,Open,0.0,24,Accounting,Mid-Market,Northeast,Rep A,,0
+L0956,Inbound Organic,2024-08-29,2024-09-14,,,,Open,0.0,24,Management Consulting,SMB,Northeast,Rep C,,0
+L0957,LinkedIn Ads,2024-06-14,,,,,Open,0.0,12,Financial Advisory,SMB,West,Rep C,,0
+L0958,Outbound Email,2023-12-11,,,,,Open,0.0,24,Financial Advisory,SMB,Northeast,Rep C,,0
+L0959,Referral,2023-11-28,2023-12-15,2023-12-31,2024-01-25,2024-03-05,Closed Won,9900.0,24,Accounting,SMB,Southeast,Rep D,98.0,0
+L0960,Paid Search,2023-12-17,2024-01-03,,,,Open,0.0,24,Legal,Enterprise,West,Rep E,,0
+L0961,Paid Search,2023-12-20,2024-01-09,2024-01-26,2024-02-06,2024-05-14,Closed Won,9100.0,12,Legal,Mid-Market,Northeast,Rep D,146.0,0
+L0962,LinkedIn Ads,2023-10-30,2023-11-11,2023-11-20,2023-12-04,2024-08-28,Closed Won,35700.0,24,Accounting,Enterprise,Northeast,Rep A,303.0,0
+L0963,LinkedIn Ads,2023-04-21,2023-05-09,2023-05-25,,,Open,0.0,24,Management Consulting,SMB,Midwest,Rep A,,0
+L0964,Outbound Email,2023-04-16,,,,,Open,0.0,12,Accounting,Mid-Market,Northeast,Rep A,,0
+L0965,Paid Search,2024-10-06,,,,,Open,0.0,24,Legal,SMB,Northeast,Rep B,,0
+L0966,Outbound Email,2023-11-23,,,,,Open,0.0,36,Accounting,Mid-Market,Northeast,Rep B,,0
+L0967,Paid Search,2024-10-06,,,,,Open,0.0,12,Legal,SMB,Southeast,Rep E,,0
+L0968,Referral,2023-05-12,,,,,Open,0.0,24,Accounting,SMB,Southeast,Rep B,,0
+L0969,LinkedIn Ads,2023-12-28,,,,,Open,0.0,36,Legal,Mid-Market,Northeast,Rep A,,0
+L0970,LinkedIn Ads,2023-06-09,,,,,Open,0.0,36,Accounting,SMB,Midwest,Rep E,,0
+L0971,Outbound Email,2023-07-08,2023-07-26,,,,Open,0.0,12,Financial Advisory,SMB,Midwest,Rep B,,0
+L0972,Inbound Organic,2023-02-01,2023-02-18,2023-03-05,2023-03-27,2023-05-14,Closed Lost,0.0,24,Accounting,Mid-Market,Northeast,Rep E,,0
+L0973,Paid Search,2023-04-12,,,,,Open,0.0,36,Legal,SMB,Southeast,Rep D,,0
+L0974,Outbound Email,2024-09-15,,,,,Open,0.0,24,Accounting,Enterprise,West,Rep E,,0
+L0975,Outbound Email,2023-08-25,,,,,Open,0.0,12,Accounting,Mid-Market,Midwest,Rep E,,0
+L0976,Outbound Email,2024-02-17,,,,,Open,0.0,12,Accounting,Mid-Market,Southeast,Rep A,,0
+L0977,LinkedIn Ads,2023-11-14,,,,,Open,0.0,24,Accounting,Mid-Market,Midwest,Rep D,,0
+L0978,Inbound Organic,2023-10-11,2023-10-29,,,,Open,0.0,12,Accounting,Mid-Market,Northeast,Rep C,,0
+L0979,Paid Search,2023-12-18,2024-01-08,2024-01-19,,,Open,0.0,12,Legal,Mid-Market,West,Rep D,,0
+L0980,Outbound Email,2023-05-27,2023-06-13,2023-06-23,2023-07-10,2023-09-23,Closed Lost,0.0,12,Management Consulting,Enterprise,International,Rep D,,0
+L0981,Referral,2024-10-25,2024-11-04,2024-11-16,2024-12-03,,Open,0.0,24,Accounting,Mid-Market,International,Rep C,,0
+L0982,Outbound Email,2024-07-11,2024-07-18,,,,Open,0.0,12,Legal,SMB,Northeast,Rep B,,0
+L0983,Referral,2024-05-23,2024-06-03,2024-06-16,2024-07-13,2024-10-20,Closed Lost,0.0,36,Management Consulting,SMB,Southeast,Rep E,,0
+L0984,Outbound Email,2023-11-16,2023-11-23,,,,Open,0.0,24,Accounting,Mid-Market,Northeast,Rep D,,0
+L0985,Paid Search,2023-05-05,,,,,Open,0.0,36,Legal,SMB,Southeast,Rep E,,0
+L0986,Inbound Organic,2024-09-17,,,,,Open,0.0,36,Accounting,SMB,Southeast,Rep B,,0
+L0987,Outbound Email,2023-09-07,,,,,Open,0.0,12,Accounting,SMB,Midwest,Rep E,,0
+L0988,Paid Search,2023-02-19,2023-02-27,2023-03-18,2023-04-03,2023-07-25,Closed Won,15500.0,24,Legal,Mid-Market,Northeast,Rep B,156.0,0
+L0989,Inbound Organic,2023-09-08,,,,,Open,0.0,12,Financial Advisory,SMB,International,Rep C,,0
+L0990,Outbound Email,2024-06-25,,,,,Open,0.0,36,Financial Advisory,Mid-Market,Northeast,Rep E,,0
+L0991,Outbound Email,2024-03-01,,,,,Open,0.0,12,Financial Advisory,Mid-Market,Northeast,Rep B,,0
+L0992,Paid Search,2024-05-29,,,,,Open,0.0,24,Legal,Mid-Market,West,Rep B,,0
+L0993,Outbound Email,2024-06-24,,,,,Open,0.0,24,Accounting,SMB,West,Rep E,,0
+L0994,Outbound Email,2023-06-12,,,,,Open,0.0,12,Legal,Mid-Market,Southeast,Rep E,,0
+L0995,LinkedIn Ads,2024-09-19,,,,,Open,0.0,24,Accounting,Mid-Market,Midwest,Rep B,,0
+L0996,Paid Search,2023-10-31,,,,,Open,0.0,12,Accounting,SMB,Northeast,Rep B,,0
+L0997,Outbound Email,2024-03-13,,,,,Open,0.0,12,Accounting,Mid-Market,Northeast,Rep B,,0
+L0998,Outbound Email,2023-01-03,2023-01-09,,,,Open,0.0,12,Legal,SMB,Midwest,Rep A,,0
+L0999,Referral,2024-10-28,,,,,Open,0.0,12,Legal,Enterprise,Southeast,Rep C,,0
+L1000,LinkedIn Ads,2023-07-28,,,,,Open,0.0,24,Accounting,SMB,Midwest,Rep B,,0
